@@ -502,5 +502,181 @@ window.MODULE_DATA.topics=[
     "difficulty": "mittel",
     "title": "Wellendichtungen und Massenstrommessung",
     "summary": "Wellendichtungen sollen den Dampfaustritt an Hoch-/Mitteldruckturbinen und Lufteintritt an Niederdruckturbinen begrenzen. Die Vorlesung behandelt außerdem Messblenden zur Dampf-Massenstrommessung. [EWS V06, Folien 25–28, 32–33]"
+  },
+  {
+    "id": "ews-2627-s00-def",
+    "lecture": "Speicherung 0",
+    "chapter": "Grundlagen",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Idealer und realer Energiespeicher",
+    "summary": "Ein idealer Energiespeicher nimmt Energie beim Laden auf, bewahrt sie verlustfrei und gibt sie kontrolliert ab. Reale Speicher sind durch Verluste und begrenzte Lade-/Entladeleistung limitiert. Speicherbedarf entsteht bei zeitlich schwankender Erzeugung und Verbrauch. [Quelle: 2026_EWS_Speicher_0_Einführung.pdf, S. 3–5]"
+  },
+  {
+    "id": "ews-2627-s00-ziel",
+    "lecture": "Speicherung 0",
+    "chapter": "Lernziele",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Prüfungsziele des Speicherungsteils",
+    "summary": "Der Speicherungsteil verlangt die Berechnung nötiger Speicherkapazitäten aus einfachen Last-/Erzeugungsgängen, Erklärung mechanischer, chemischer und thermischer Speicher samt Kenngrößen sowie sachgerechte technische Auswahl. In diesen Uploads liegen bislang Einführung, Batterie und Speicherbedarf vor; chemische, mechanische und thermische Spezialvorlesungen fehlen noch. [Quelle: Speicher_0_Einführung, S. 5–6]"
+  },
+  {
+    "id": "ews-2627-s01-klassen",
+    "lecture": "Speicherung 1",
+    "chapter": "Batterien",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Primär-, Sekundär- und Tertiärbatterien",
+    "summary": "Vorlesung differenziert Primärbatterien (nicht wiederaufladbar), Sekundärbatterien (wiederaufladbar, z. B. Li-Ionen) sowie als Tertiärbeispiele Redox-Flow und Brennstoffzelle/Elektrolyse. Eigenschaften und jeweilige Beispiele mündlich erläutern. [Quelle: 2026_EWS_Speicher_1_Batterietestung.pdf, S. 2]"
+  },
+  {
+    "id": "ews-2627-s01-zelle",
+    "lecture": "Speicherung 1",
+    "chapter": "Batterien",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Aufbau der Batterie: Anode, Kathode, Elektrolyt",
+    "summary": "Beim Entladen findet Oxidation an der Anode und Reduktion an der Kathode statt. Ionen wandern durch den Elektrolyten; Elektronen müssen den äußeren Stromkreis durchlaufen, weil der Elektrolyt idealerweise elektronisch isoliert. Die Elektrodenpotenzialdifferenz liefert die Zellspannung. [Quelle: Speicher_1_Batterietestung, S. 3–4]"
+  },
+  {
+    "id": "ews-2627-s01-groessen",
+    "lecture": "Speicherung 1",
+    "chapter": "Batteriekenngrößen",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Kapazität, C-Rate und State of Charge",
+    "summary": "Ladung Q = ∫I dt; bei konstantem Strom Q=I·t. Batterieenergie näherungsweise E=U_mittel·Q. C-Rate gibt den Strom relativ zur Nennkapazität an (0,5C bei 800 mAh -> 400 mA). SOC ist der aktuelle Ladezustand bezogen auf die Nenn-/nutzbare Kapazität. [Quelle: Speicher_1_Batterietestung, S. 5–6; Speicher-Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-verfahren",
+    "lecture": "Speicherung 1",
+    "chapter": "Ladeverfahren",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "CC-, CV- und weitere Ladeverfahren",
+    "summary": "Konstantstrom (CC/I-Ladung), Konstantspannung (CV/U-Ladung) sowie kombinierte CC-CV-Verfahren unterscheiden. Abschaltkriterien dienen dem Schutz vor Über-/Unterladung. Reale Ladeprozesse weichen von idealen Q/I-Rechnungen ab. [Quelle: Speicher_1_Batterietestung, S. 8–11; Speicher-Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-kurven",
+    "lecture": "Speicherung 1",
+    "chapter": "Batteriekennlinien",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Spannungsverlauf, Innenwiderstand und Temperatureinfluss",
+    "summary": "Höhere Lade-/Entladeraten erhöhen den Spannungsabfall am Innenwiderstand und können die nutzbare Kapazität durch Transportbegrenzungen senken. Temperatur ändert Reaktionskinetik, Innenwiderstand und verfügbare Kapazität. Aus Strom-Spannungs-Kurven C-Rate und Coulomb-Effizienz abschätzen. [Quelle: Speicher_1_Batterietestung, S. 12–16; Speicher-Übung 1, S. 2]"
+  },
+  {
+    "id": "ews-2627-s01-uebung",
+    "lecture": "Speicherung Ü1",
+    "chapter": "Rechenübung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Li-Ionen-Batterie: 800 mAh, 3,7 V",
+    "summary": "Übungsblatt 1: 800 mAh in 2880 C umrechnen; bei 70 % SOC ideal 240 mAh nachladen -> bei 0,3 A 0,8 h; mit 0,5 C (0,4 A) von 100 % auf 10 % SOC ideal 1,8 h; gespeicherte Nennenergie ca. 2,96 Wh. Reale Ladedauer durch Ladeverfahren und Verluste länger. [Quelle: 2026_EWS-Ü_1_Batterietest.pdf, S. 1; handschriftliche Lösungen S. 3]"
+  },
+  {
+    "id": "ews-2627-s02-residual",
+    "lecture": "Speicherung 2",
+    "chapter": "Last und Erzeugung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Lastgang, Erzeugungsgang und Residuallast",
+    "summary": "P_L(t) ist der Verbrauchs- und P_E(t) der Erzeugungs-Leistungsverlauf; P_R(t)=P_L(t)-P_E(t). Positive Residuallast zeigt Mangel, negative Überschuss. Gleiche Jahresenergie von Erzeugung und Verbrauch allein garantiert keine zeitlich passende Deckung. [Quelle: 2026_EWS_Speicher_2_Speicherbedarf.pdf, S. 3–7]"
+  },
+  {
+    "id": "ews-2627-s02-dimension",
+    "lecture": "Speicherung 2",
+    "chapter": "Dimensionierung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Idealer Speicher aus Leistungsgängen bemessen",
+    "summary": "Für idealen verlustfreien Speicher zeitliche Energiesalden integrieren. Positive Residuallast erfordert Entladung, negative Ladung. Mindest-Energiekapazität aus der Spannweite des kumulierten Energiesaldos über eine betrachtete Periode bestimmen; außerdem maximale erforderliche Lade-/Entladeleistung beachten. [Quelle: Speicher_2_Speicherbedarf, S. 10–12; Speicher-Übung 2, S. 1]"
+  },
+  {
+    "id": "ews-2627-s02-real",
+    "lecture": "Speicherung 2",
+    "chapter": "Wirkungsgrade",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Speicherdimensionierung mit Lade- und Entladeverlusten",
+    "summary": "Reale Speicher benötigen Speicher-/Entnahmewirkungsgrade und Grenzwerte für Leistung und Energie. Bei Energiemangel muss die entnommene Speichermenge den Auswirkungsgrad der Entladung berücksichtigen; nutzbarer Überschuss reduziert sich durch Einspeicherverluste. [Quelle: Speicher_2_Speicherbedarf, S. 12; Speicher-Übung 2, S. 1]"
+  },
+  {
+    "id": "ews-2627-s02-auswahl",
+    "lecture": "Speicherung 2",
+    "chapter": "Technologiewahl",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Energiedichte, Leistungsdichte und Ragone-Diagramm",
+    "summary": "Speicherwahl richtet sich nach Energie- und Leistungsdichte, Dauer, Reaktions-/Zugriffszeit, Wirkungsgrad, Lebensdauer, Kosten und Umweltauswirkungen. Das Ragone-Diagramm vergleicht Technologien nach spezifischer Energie und spezifischer Leistung. [Quelle: Speicher_2_Speicherbedarf, S. 13–15]"
+  },
+  {
+    "id": "ews-2627-s02-anwendung",
+    "lecture": "Speicherung 2",
+    "chapter": "Anwendungen",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Kurz- und Langzeitspeicher im Energiesystem",
+    "summary": "Unterschiedliche Speicheraufgaben: mobile Geräte und Fahrzeuge, unterbrechungsfreie Versorgung, Frequenzhaltung, Ausgleich intermittierender erneuerbarer Erzeugung sowie Wärmeversorgung. Benötigte Speicherkapazität hängt von der zeitlichen Struktur des Leistungsdefizits ab. [Quelle: Speicher_2_Speicherbedarf, S. 16–23]"
+  },
+  {
+    "id": "ews-2627-s02-wind",
+    "lecture": "Speicherung Ü2",
+    "chapter": "Windenergie",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Windkraft-Jahresgang mit Daten in zweistündiger Auflösung",
+    "summary": "Übung 2 nutzt eine Excel-Tabelle mit Jahrstunde und Onshore-/Offshore-Leistung in MW (alle zwei Stunden). Jahresgänge zeichnen, Offshore-Erzeugung auf dieselbe mittlere Leistung wie Onshore skalieren und die Unterschiede des nötigen Speichers qualitativ diskutieren; Elektrolyse als Speicherpfad bewerten. [Quelle: 2026_EWS-Ü_2_Speicherdimensionierung.pdf, S. 2; 2026_EWS-Ü_2_Erzeugungsleistung-Windkraft_D.xlsx, Spalten A–C]"
+  },
+  {
+    "id": "ews-2627-wand-pruef",
+    "lecture": "Wandlung Prüfung",
+    "chapter": "Prüfungsvorbereitung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Prüfungsfragen-Katalog für Energiewandlung",
+    "summary": "Das hochgeladene Dokument aus WiSe 2024/25 enthält Fragen zu Thermodynamik A/B und Vorlesungen 1–6, unter anderem Joule-Prozess, Verbrennung/Luftzahl, Wärme- und Dampfkraftprozesse, GuD, ORC und Geothermie. Als Fragenpool für das freie mündliche Erklären nutzen, nicht als rechtsverbindliche Stoffabgrenzung für 2026/27. [Quelle: EWS Prüfungsinhalte Wandlungsteil.pdf, S. 1–4]"
+  },
+  {
+    "id": "ews-2627-archiv2021",
+    "lecture": "Speicherung Ergänzung",
+    "chapter": "Referenz",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Älteres handschriftliches Batterieskript (2021)",
+    "summary": "Das gescannte 2021_EWS_Skript.pdf enthält handschriftliche Erläuterungen zur Batterie (u.a. elektrochemischer Aufbau, Lade-/Entladekennlinien und Kapazitätsberechnung). Es ist als Vertiefungsreferenz geeignet; für die Prüfung 2026/27 sind die aktuellen Vorlesungsfolien 0–2 vorrangig. [Quelle: 2021_EWS_Skript.pdf, S. 1–29]"
   }
 ];
