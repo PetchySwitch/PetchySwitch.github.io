@@ -273,5 +273,173 @@ window.MODULE_DATA.topics=[
       "WS 2026/27"
     ],
     "difficulty": "mittel"
+  },
+  {
+    "id": "wri-dec26-l10-begriff",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Grundlagen",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Leistungsstörungen: Grundtatbestand und Fallgruppen",
+    "summary": "Eine Leistungsstörung liegt vor, wenn Haupt- oder Nebenleistungspflichten nicht oder nicht vertragsgemäß erfüllt werden. Fallgruppen sind Nichtleistung, Verzug, Nebenpflichtverletzung sowie Gewährleistung. Der Grundtatbestand § 280 Abs. 1 BGB verlangt Schuldverhältnis, Pflichtverletzung, Vertretenmüssen und Schaden. [Quelle: WI WRI 10 Leistungsstörungen.pdf, F. 3–9; Merkblatt Leistungsstörungen, S. 1]"
+  },
+  {
+    "id": "wri-dec26-l10-verschulden",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Schadensersatz",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Vorsatz, Fahrlässigkeit und Erfüllungsgehilfe",
+    "summary": "Vorsatz und Fahrlässigkeit nach § 276 BGB unterscheiden. Der Schuldner muss gemäß § 278 BGB Verschulden eines eingesetzten Erfüllungsgehilfen grundsätzlich wie eigenes vertreten. Die Dozentin betont die Trennung von vertraglichem und deliktischem Schadensersatz. [Quelle: WI WRI 10 Leistungsstörungen.pdf, F. 6–7]"
+  },
+  {
+    "id": "wri-dec26-l10-neben",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Schadensersatz",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Schadensersatz neben der Leistung",
+    "summary": "Für Schäden wegen Verletzung einer Schutz- oder Nebenpflicht §§ 280 Abs. 1, 241 Abs. 2 BGB prüfen. Der Anspruch auf die Hauptleistung bleibt grundsätzlich bestehen; die Pflichtverletzung muss schuldhaft gewesen sein und einen Schaden verursacht haben. [Quelle: WI WRI 10 Leistungsstörungen.pdf, F. 8–11]"
+  },
+  {
+    "id": "wri-dec26-l10-statt",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Schadensersatz",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Schadensersatz statt der Leistung und Fristsetzung",
+    "summary": "Für Nichtleistung prüft die Veranstaltung §§ 280 Abs. 1 und 3, 281 BGB: Vertrag, fälliger/durchsetzbarer Anspruch, Nichtleistung, grundsätzlich angemessene Nachfrist (Ausnahmen § 281 Abs. 2), erfolgloser Fristablauf, Vertretenmüssen, Schaden. Die Veranstaltung nennt besonders den Deckungskauf. [Quelle: WI WRI 10 Leistungsstörungen.pdf, F. 12–14; Übungsblatt 10 mit Lösung, S. 4]"
+  },
+  {
+    "id": "wri-dec26-l10-verzug",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Schuldnerverzug",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Schuldnerverzug, Mahnung und Entbehrlichkeit",
+    "summary": "Schadensersatz wegen Verzögerung §§ 280 Abs. 1 und 2, 286 BGB. Prüfen: Schuldverhältnis, fällige/durchsetzbare Leistung, Nichtleistung, Mahnung oder Entbehrlichkeit, Vertretenmüssen und Schaden. Kalendermäßig bestimmte Leistungszeit kann Mahnung entbehrlich machen (§ 286 Abs. 2 BGB). [Quelle: WI WRI 10 Leistungsstörungen.pdf, F. 15–24]"
+  },
+  {
+    "id": "wri-dec26-l10-zinsen",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Zahlungsverzug",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Zahlungsverzug, 30-Tage-Regel und Verzugszinsen",
+    "summary": "§ 286 Abs. 3 BGB enthält besondere Verzugsvoraussetzungen für Entgeltforderungen; bei Verbraucher-Schuldnern ist der Hinweis auf die automatische 30-Tage-Regel erforderlich. § 288 BGB enthält unterschiedliche Zinsaufschläge für Verbraucher- und Nichtverbraucherbeteiligung. Aktuellen Basiszinssatz nicht ungeprüft aus den Vorlesungsunterlagen übernehmen. [Quelle: WI WRI 10 Leistungsstörungen.pdf, F. 22–25; Merkblatt Leistungsstörungen, S. 2]"
+  },
+  {
+    "id": "wri-dec26-l10-fall",
+    "lecture": "Leistungsstörungen Übung",
+    "chapter": "Fallbearbeitung",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Übungsblatt 10: Schaden, Fristsetzung und Deckungskauf",
+    "summary": "Das Übungsblatt enthält Abgrenzungen zwischen Schadensersatz neben und statt der Leistung. Im Radladerfall (Kaufpreis 60.000 €, Ersatzkauf 65.000 €) sind Fristsetzung, Vertretenmüssen des Mitarbeiters und ein möglicher Mehrkostenschaden von 5.000 € zu prüfen. Zunächst eigene Lösung, dann Musterlösung vergleichen. [Quelle: WI WRI Übungsblatt 10.pdf, S. 1–2; mit Lösung, S. 1–6]"
+  },
+  {
+    "id": "wri-dec26-k11-vertrag",
+    "lecture": "Kaufrecht I",
+    "chapter": "Kaufvertrag",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Kaufvertrag und Pflichten aus § 433 BGB",
+    "summary": "Beim Kaufvertrag schuldet der Verkäufer Übergabe, Eigentumsverschaffung sowie sach- und rechtsmangelfreie Leistung; der Käufer schuldet Kaufpreiszahlung und Abnahme. Kaufgegenstände können Sachen, Rechte und sonstige Gegenstände sein. [Quelle: WI WRI 11 Kaufrecht I.pdf, F. 2–6]"
+  },
+  {
+    "id": "wri-dec26-k11-neu",
+    "lecture": "Kaufrecht I",
+    "chapter": "Kaufrecht",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Kaufrechtsreform 2022 und digitale Gegenstände",
+    "summary": "Die Vorlesung erläutert das seit 01.01.2022 reformierte Kaufrecht und die Unterscheidung zwischen analogen Waren, Waren mit digitalen Elementen sowie digitalen Produkten. Besondere Regeln für Verbrauchsgüterkäufe beachten. [Quelle: WI WRI 11 Kaufrecht I.pdf, F. 7–10, 15–16]"
+  },
+  {
+    "id": "wri-dec26-k11-mangel",
+    "lecture": "Kaufrecht I",
+    "chapter": "Gewährleistung",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Sachmangel nach § 434 BGB",
+    "summary": "Sachmängelprüfung umfasst subjektive Anforderungen, objektive Anforderungen und Montageanforderungen. Maßgeblich ist grundsätzlich der Zustand bei Gefahrübergang; subjektive Beschaffenheitsvereinbarungen und objektive Eignung unterscheiden. [Quelle: WI WRI 11 Kaufrecht I.pdf, F. 17–21]"
+  },
+  {
+    "id": "wri-dec26-k11-ansprueche",
+    "lecture": "Kaufrecht I",
+    "chapter": "Gewährleistung",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Rechte aus § 437 BGB und Zweistufigkeit",
+    "summary": "Bei einem Sachmangel kommen Nacherfüllung, Rücktritt, Minderung sowie Schadens- oder Aufwendungsersatz in Betracht. In der Regel hat Nacherfüllung Vorrang; weitere Rechte sind nach eigenen Voraussetzungen und möglichen Fristen zu prüfen. [Quelle: WI WRI 11 Kaufrecht I.pdf, F. 23–27, 32]"
+  },
+  {
+    "id": "wri-dec26-k11-nacherf",
+    "lecture": "Kaufrecht I",
+    "chapter": "Nacherfüllung",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Prüfung des Nacherfüllungsanspruchs",
+    "summary": "§ 439 BGB: grundsätzlich Nachbesserung oder Nachlieferung. Prüfung gemäß Vorlesung: Kaufvertrag, Sachmangel gemäß § 434 BGB, Sachmangel bei Gefahrübergang, Gewährleistung nicht ausgeschlossen und nicht verjährt, Nacherfüllung nicht unmöglich oder unverhältnismäßig. [Quelle: WI WRI 11 Kaufrecht I.pdf, F. 24–31]"
+  },
+  {
+    "id": "wri-dec26-k11-garantie",
+    "lecture": "Kaufrecht I",
+    "chapter": "Gewährleistung",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Garantie und gesetzliche Gewährleistung unterscheiden",
+    "summary": "Gewährleistung ist gesetzlich und setzt Mangel/weitere Anspruchsvoraussetzungen voraus; Garantie ist eine zusätzliche freiwillig begründete Einstandspflicht, deren Inhalt sich nach der Garantieerklärung richtet (§ 443 BGB). [Quelle: WI WRI 11 Kaufrecht I.pdf, F. 33–34]"
+  },
+  {
+    "id": "wri-dec26-k11-fristen",
+    "lecture": "Kaufrecht I",
+    "chapter": "Gewährleistung",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Verjährung und Verbrauchsgüterkauf",
+    "summary": "Die Vorlesung behandelt für bewegliche Sachen typischerweise die zweijährige Gewährleistungsverjährung nach § 438 Abs. 1 Nr. 3 BGB ab Ablieferung sowie spezielle Regeln und Beweislastfragen im Verbrauchsgüterkauf (§§ 474 ff. BGB). Ausnahmen im Einzelfall prüfen. [Quelle: WI WRI 11 Kaufrecht I.pdf, F. 15–16, 24–25]"
   }
 ];
