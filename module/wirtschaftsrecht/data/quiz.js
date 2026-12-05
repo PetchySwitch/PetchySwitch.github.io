@@ -304,5 +304,185 @@ window.MODULE_DATA.quiz=[
     ],
     "correct": 0,
     "explanation": "Die Vorlesung unterscheidet Hol-, Bring- und Schickschuld. [Vertragsrecht II F. 3–6]"
+  },
+  {
+    "id": "wri-dec26-l10-q1",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Schadensersatz",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Vorschrift enthält den Grundtatbestand des vertraglichen Schadensersatzes?",
+    "options": [
+      "§ 280 Abs. 1 BGB",
+      "§ 929 BGB",
+      "§ 985 BGB"
+    ],
+    "correct": 0,
+    "explanation": "§ 280 Abs. 1 BGB ist die Grundnorm im Leistungsstörungsrecht. [Foliensatz 10, F. 4]"
+  },
+  {
+    "id": "wri-dec26-l10-q2",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Verzug",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wann kann eine Mahnung beim Schuldnerverzug entbehrlich sein?",
+    "options": [
+      "Bei einem kalendermäßig bestimmten Leistungstermin",
+      "Immer bei jeder Warenbestellung",
+      "Nie"
+    ],
+    "correct": 0,
+    "explanation": "§ 286 Abs. 2 Nr. 1 BGB. [Foliensatz 10, F. 21]"
+  },
+  {
+    "id": "wri-dec26-l10-q3",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Haftung",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Norm regelt grundsätzlich das Verschulden eines Erfüllungsgehilfen?",
+    "options": [
+      "§ 278 BGB",
+      "§ 433 BGB",
+      "§ 142 BGB"
+    ],
+    "correct": 0,
+    "explanation": "Die Zurechnung erfolgt regelmäßig über § 278 BGB. [Foliensatz 10, F. 7]"
+  },
+  {
+    "id": "wri-dec26-l10-q4",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Schadensersatz",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Was ist für Schadensersatz statt der Leistung bei Nichtleistung typischerweise nötig?",
+    "options": [
+      "Erfolglose angemessene Fristsetzung oder gesetzliche Entbehrlichkeit",
+      "Nur eine unverbindliche Nachfrage",
+      "Allein ein beschädigtes Produkt"
+    ],
+    "correct": 0,
+    "explanation": "§ 281 BGB verlangt i. d. R. eine angemessene Nachfrist. [Foliensatz 10, F. 13–14]"
+  },
+  {
+    "id": "wri-dec26-l10-q5",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Fall",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wie hoch sind die Mehrkosten im Radlader-Deckungskauf von 60.000 € auf 65.000 €?",
+    "options": [
+      "5.000 €",
+      "125.000 €",
+      "0 €"
+    ],
+    "correct": 0,
+    "explanation": "Rechnerischer Mehrbetrag 65.000−60.000=5.000 €. Ob Anspruch besteht, ist gesondert zu prüfen. [Übungsblatt 10, Fall 3]"
+  },
+  {
+    "id": "wri-dec26-k11-q1",
+    "lecture": "Kaufrecht I",
+    "chapter": "Pflichten",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Hauptpflicht gehört zum Verkäufer aus § 433 Abs. 1 BGB?",
+    "options": [
+      "Eigentumsverschaffung und mangelfreie Leistung",
+      "Nur Kaufpreiszahlung",
+      "Nur Annahme der Rechnung"
+    ],
+    "correct": 0,
+    "explanation": "Kernpflichten des Verkäufers. [Foliensatz 11, F. 5]"
+  },
+  {
+    "id": "wri-dec26-k11-q2",
+    "lecture": "Kaufrecht I",
+    "chapter": "Sachmangel",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Merkmale sind für § 434 BGB relevant?",
+    "options": [
+      "Subjektive, objektive und Montageanforderungen",
+      "Nur die Farbe der Verpackung",
+      "Nur eine Werbeanzeige"
+    ],
+    "correct": 0,
+    "explanation": "§ 434 BGB sieht mehrere Anforderungsgruppen vor. [Foliensatz 11, F. 17–19]"
+  },
+  {
+    "id": "wri-dec26-k11-q3",
+    "lecture": "Kaufrecht I",
+    "chapter": "Rechte",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welches Recht steht bei einem Sachmangel grundsätzlich zuerst im Fokus?",
+    "options": [
+      "Nacherfüllung nach § 439 BGB",
+      "Automatische Strafzahlung",
+      "Sofort jede Vertragsstrafe"
+    ],
+    "correct": 0,
+    "explanation": "Gewährleistungsrechte sind grundsätzlich zweistufig aufgebaut; Nacherfüllung zuerst. [Foliensatz 11, F. 26–28]"
+  },
+  {
+    "id": "wri-dec26-k11-q4",
+    "lecture": "Kaufrecht I",
+    "chapter": "Nacherfüllung",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Formen kann Nacherfüllung annehmen?",
+    "options": [
+      "Nachbesserung und Nachlieferung",
+      "Zinszahlung und Abtretung",
+      "Widerspruch und Widerruf"
+    ],
+    "correct": 0,
+    "explanation": "§ 439 BGB. [Foliensatz 11, F. 28]"
+  },
+  {
+    "id": "wri-dec26-k11-q5",
+    "lecture": "Kaufrecht I",
+    "chapter": "Zeitpunkt",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Zu welchem Zeitpunkt muss der Sachmangel grundsätzlich vorliegen?",
+    "options": [
+      "Beim Gefahrübergang",
+      "Erst beim Weiterverkauf in fünf Jahren",
+      "Nur bei Vertragsschluss"
+    ],
+    "correct": 0,
+    "explanation": "§ 434 Abs. 1 BGB und Gefahrübergang, häufig Übergabe. [Foliensatz 11, F. 20]"
   }
 ];
