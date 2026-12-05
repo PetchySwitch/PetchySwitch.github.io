@@ -315,5 +315,173 @@ window.MODULE_DATA.flashcards=[
       "WS 2026/27"
     ],
     "difficulty": "mittel"
+  },
+  {
+    "id": "plt-dec26-k31-card1",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Worin unterscheidet sich ein Schaltnetz von einem Schaltwerk?",
+    "back": "Schaltnetz: Ausgang hängt nur von aktueller Eingabe ab. Schaltwerk: Ausgang/Zustandsübergang kann vom vorherigen Zustand abhängen; es besitzt ein Gedächtnis. [Schaltnetze VL, S. 13; Schaltwerke VL, S. 7–13]"
+  },
+  {
+    "id": "plt-dec26-k31-card2",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was ist der Zweck eines KV-Diagramms?",
+    "back": "Minterme benachbart gruppieren und boolesche Schaltfunktionen vereinfachen. [Schaltnetze VL, S. 21–24]"
+  },
+  {
+    "id": "plt-dec26-k31-card3",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was bedeutet ein Don’t-care-Zustand?",
+    "back": "Eine Eingabekombination, bei der der Ausgang nicht festgelegt sein muss; kann bei sinnvoller Begründung zur Minimierung genutzt werden. [Lösungen Schaltnetze R04, S. 9–13]"
+  },
+  {
+    "id": "plt-dec26-k31-card4",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie lautet die 2-aus-3-Mehrheitsfunktion bei drei Druckschaltern?",
+    "back": "V = PS1·PS2 + PS1·PS3 + PS2·PS3. Zwei oder drei 1-Signale führen zur Ventilschließung. [Lösungen Schaltnetze R04, S. 6]"
+  },
+  {
+    "id": "plt-dec26-k31-card5",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wann zeigt die Kompressorsteuerung die Störlampe an?",
+    "back": "Bei p ≤ 2 bar (Grenzschalterzustand S1=S2=S3=0), gemäß Übung 3.7. [Lösungen Schaltnetze R04, S. 9]"
+  },
+  {
+    "id": "plt-dec26-k32-card1",
+    "lecture": "Kap. 3.2",
+    "chapter": "FSM",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wofür stehen X,Y,Z,z0,ω,δ bei einer FSM?",
+    "back": "Eingabealphabet, Ausgabealphabet, Zustandsmenge, Startzustand, Ausgabefunktion, Zustandsübergangsfunktion. [Schaltwerke VL, S. 11]"
+  },
+  {
+    "id": "plt-dec26-k32-card2",
+    "lecture": "Kap. 3.2",
+    "chapter": "Moore",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wovon hängt die Ausgabe eines Moore-Automaten ab?",
+    "back": "Nur vom aktuellen Zustand: y=ω(z). [Schaltwerke VL, S. 13–17]"
+  },
+  {
+    "id": "plt-dec26-k32-card3",
+    "lecture": "Kap. 3.2",
+    "chapter": "Mealy",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wovon hängt die Ausgabe eines Mealy-Automaten ab?",
+    "back": "Vom aktuellen Zustand und der Eingabe: y=ω(z,x). [Schaltwerke VL, S. 26–29]"
+  },
+  {
+    "id": "plt-dec26-k32-card4",
+    "lecture": "Kap. 3.2",
+    "chapter": "Umwandlung",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Warum kann Mealy→Moore zusätzliche Zustände erfordern?",
+    "back": "Ein Moore-Zustand besitzt eine fest zugeordnete Ausgabe; Mealy-Übergänge mit verschiedenen Ausgaben können entsprechend mehrere Moore-Zustände verlangen. [Schaltwerke VL, S. 30–35]"
+  },
+  {
+    "id": "plt-dec26-k32-card5",
+    "lecture": "Kap. 3.2",
+    "chapter": "Graph",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wo stehen die Ausgaben typischerweise beim Moore- bzw. Mealy-Automaten?",
+    "back": "Moore: an Zuständen/Knoten; Mealy: an Übergängen/Kanten. [Schaltwerke VL, S. 17–18, 27–28]"
+  },
+  {
+    "id": "plt-dec26-prakt4-card1",
+    "lecture": "Praktikum 4",
+    "chapter": "Ablauf",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche drei Schritte verlangt Praktikumsaufgabe 4?",
+    "back": "Ersten Wert 0/1 einlesen, zweiten Wert 0/1 einlesen und dann UND bzw. ODER auswählen. [Aufgabe 4, S. 2]"
+  },
+  {
+    "id": "plt-dec26-prakt4-card2",
+    "lecture": "Praktikum 4",
+    "chapter": "Fehler",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was passiert bei ungültiger Eingabe laut Praktikum 4?",
+    "back": "Ausgabe F bzw. Fehlermeldung; Automat bleibt im aktuellen Zustand. [Aufgabe 4, S. 2]"
+  },
+  {
+    "id": "plt-dec26-prakt4-card3",
+    "lecture": "Praktikum 4",
+    "chapter": "Variablen",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche globalen Variablen empfiehlt das Blatt?",
+    "back": "E_0, E_1, EAND, EOR und Reset als BOOL, Ausgabe als STRING. AND und OR nicht als Variablennamen verwenden. [Aufgabe 4, S. 2–3]"
+  },
+  {
+    "id": "plt-dec26-prakt4-card4",
+    "lecture": "Praktikum 4",
+    "chapter": "Visualisierung",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie wird die STRING-Ausgabe in CODESYS-Visualisierung dargestellt?",
+    "back": "Platzhalter %s im Text und die Ausgabe-Variable unter Variablen → Textausgabe eintragen. [Aufgabe 4, S. 4]"
   }
 ];
