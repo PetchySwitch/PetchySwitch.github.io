@@ -656,5 +656,203 @@ window.MODULE_DATA.flashcards=[
     "difficulty": "mittel",
     "front": "Welche technischen Maßnahmen gegen Tropfenerosion werden genannt?",
     "back": "Zum Beispiel Härtung der Laufschaufelvorderkante, Tropfenabsaugung in hohlen Leitschaufeln und deren Beheizung. [V06 F. 15]"
+  },
+  {
+    "id": "ews-2627-s00-f1",
+    "lecture": "Speicherung 0",
+    "chapter": "Grundlagen",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was ist der Unterschied zwischen einem idealen und realen Energiespeicher?",
+    "back": "Ideal: Laden, verlustfrei halten, kontrolliert entladen. Real: Verluste und begrenzte Aufnahme-/Abgabeleistung/Kapazität. [Speicher 0, S. 3]"
+  },
+  {
+    "id": "ews-2627-s00-f2",
+    "lecture": "Speicherung 0",
+    "chapter": "Grundlagen",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Warum können trotz gleicher Erzeugungs- und Verbrauchsenergie Speicher nötig sein?",
+    "back": "Weil Erzeugungs- und Lastleistung zeitlich nicht zusammenfallen; Überschüsse müssen zwischengespeichert werden. [Speicher 0, S. 4]"
+  },
+  {
+    "id": "ews-2627-s01-f1",
+    "lecture": "Speicherung 1",
+    "chapter": "Batterien",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was sind Primär- und Sekundärbatterien?",
+    "back": "Primär: nicht wiederaufladbar; Sekundär: wiederaufladbar, z. B. Li-Ionen. [Speicher 1, S. 2]"
+  },
+  {
+    "id": "ews-2627-s01-f2",
+    "lecture": "Speicherung 1",
+    "chapter": "Batterien",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was geschieht mit Elektronen und Ionen bei der Entladung?",
+    "back": "Ionen transportiert der Elektrolyt, Elektronen fließen über den äußeren elektrischen Kreis. [Speicher 1, S. 3]"
+  },
+  {
+    "id": "ews-2627-s01-f3",
+    "lecture": "Speicherung 1",
+    "chapter": "Berechnung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie viele Coulomb entsprechen 800 mAh?",
+    "back": "0,8 Ah × 3600 s/h = 2880 C. [Speicher-Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-f4",
+    "lecture": "Speicherung 1",
+    "chapter": "Berechnung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie groß ist die Entladestromstärke bei 0,5 C und 800 mAh?",
+    "back": "0,5 × 800 mA = 400 mA. [Speicher-Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-f5",
+    "lecture": "Speicherung 1",
+    "chapter": "Berechnung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie lange dauert ideal das Nachladen von 70 auf 100 % SOC bei 800 mAh und 0,3 A?",
+    "back": "0,30 × 800 mAh = 240 mAh; t=240 mAh/300 mA=0,8 h=48 min. [Speicher-Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-f6",
+    "lecture": "Speicherung 1",
+    "chapter": "Berechnung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie viel Nennenergie steckt in einer 800-mAh-Zelle bei 3,7 V?",
+    "back": "0,8 Ah × 3,7 V = 2,96 Wh ≈ 10,66 kJ. [Speicher-Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-f7",
+    "lecture": "Speicherung 1",
+    "chapter": "Kennlinien",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wodurch sinkt bei hohen Entladeraten die nutzbare Kapazität?",
+    "back": "Innenwiderstands-Spannungsabfall und Transportbegrenzungen; Grenzspannung wird früher erreicht. [Speicher 1, S. 13–14]"
+  },
+  {
+    "id": "ews-2627-s01-f8",
+    "lecture": "Speicherung 1",
+    "chapter": "Ladeverfahren",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie unterscheiden sich CC und CV?",
+    "back": "CC: konstanter Strom, Spannung ändert sich; CV: konstante Spannung, Strom nimmt typischerweise ab. [Speicher 1, S. 8–10]"
+  },
+  {
+    "id": "ews-2627-s02-f1",
+    "lecture": "Speicherung 2",
+    "chapter": "Residuallast",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie lautet die Definition der Residuallast?",
+    "back": "P_R(t)=P_L(t)-P_E(t); positiv bedeutet Energiemangel, negativ Überschuss. [Speicher 2, S. 5]"
+  },
+  {
+    "id": "ews-2627-s02-f2",
+    "lecture": "Speicherung 2",
+    "chapter": "Dimensionierung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie gelangt man von einer Leistungskurve zur Energiemenge?",
+    "back": "Leistung über die Zeit integrieren: E=∫P(t)dt; bei konstantem P: E=P·Δt. [Speicher 2, S. 3, 10–11]"
+  },
+  {
+    "id": "ews-2627-s02-f3",
+    "lecture": "Speicherung 2",
+    "chapter": "Dimensionierung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wie bestimmst du die minimale Speicherkapazität beim idealen periodischen Speicher?",
+    "back": "Kumulierte Leistungsbilanz über die Zeit integrieren und Differenz aus höchstem und niedrigstem Speicherstand bestimmen, wenn die Nettoenergie über die Periode null ist. [Speicher 2, S. 10–11]"
+  },
+  {
+    "id": "ews-2627-s02-f4",
+    "lecture": "Speicherung 2",
+    "chapter": "Wirkungsgrad",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Warum ist die Mindestkapazität eines realen Speichers häufig höher?",
+    "back": "Einspeicher- und Ausspeicherverluste sowie Betriebsgrenzen mindern die nutzbare Energie. [Speicher 2, S. 12]"
+  },
+  {
+    "id": "ews-2627-s02-f5",
+    "lecture": "Speicherung 2",
+    "chapter": "Ragone",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was zeigt ein Ragone-Diagramm?",
+    "back": "Spezifische Energie gegen spezifische Leistung verschiedener Speichertechnologien. [Speicher 2, S. 14–15]"
+  },
+  {
+    "id": "ews-2627-s02-f6",
+    "lecture": "Speicherung 2",
+    "chapter": "Wind",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Größen stehen in der Windkraft-Excel-Datei?",
+    "back": "Jahresstunde, Onshore-Windleistung und Offshore-Windleistung (MW) in 2-Stunden-Schritten. [Speicher-Übung 2, S. 2; Windkraft-Excel]"
+  },
+  {
+    "id": "ews-2627-pruef-f1",
+    "lecture": "Wandlung Prüfung",
+    "chapter": "Mündlich",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche drei Schritte zum tatsächlichen Luftbedarf stehen im Wandlungs-Fragenkatalog?",
+    "back": "Reaktionsgleichung stöchiometrisch aufstellen, Mindest-Sauerstoff-/Luftbedarf bestimmen und über die Luftzahl λ auf den tatsächlichen Luftstrom schließen. [Prüfungsinhalte Wandlungsteil, S. 2]"
+  },
+  {
+    "id": "ews-2627-pruef-f2",
+    "lecture": "Wandlung Prüfung",
+    "chapter": "Mündlich",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche zentralen Diagramme solltest du zum Gasturbinen- und Dampfkraftprozess zeichnen können?",
+    "back": "Joule-Prozess in p-v und T-s; Dampfkraftprozess in T-s. Verlustbehaftete Strömungsmaschinen ergänzen. [Prüfungsinhalte Wandlungsteil, S. 2–3]"
   }
 ];
