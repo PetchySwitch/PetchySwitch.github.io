@@ -346,5 +346,173 @@ window.MODULE_DATA.topics=[
       "Vorlesung/Übung"
     ],
     "difficulty": "mittel"
+  },
+  {
+    "id": "plt-dec26-k31-boole",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Boolesche Algebra und Schaltnetze",
+    "summary": "AND, OR, NOT und XOR als Grundfunktionen, Wahrheitstabellen, KDNF/KKNF, De-Morgan-Regeln und Minimierung über KV-Diagramm verstehen. Ein Schaltnetz hat im Gegensatz zum Schaltwerk keinen zustandsabhängigen Speicher. [Quelle: 03_1-26_PLT_Schaltnetze_VL_WS26_27_R03.pptx.pdf, S. 7–23]"
+  },
+  {
+    "id": "plt-dec26-k31-quine",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Minimierung mit Quine-McCluskey",
+    "summary": "Neben dem KV-Diagramm beschreibt die Vorlesung die systematische Minimierung boolescher Funktionen über Quine-McCluskey, insbesondere bei vielen Eingangsvariablen. [Quelle: Schaltnetze VL R03, S. 30–33]"
+  },
+  {
+    "id": "plt-dec26-k31-mehr-ueb",
+    "lecture": "Kap. 3.1 Übung",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Weitere Schaltungsaufgaben: Sensorik, Redundanz und Fahrstuhl",
+    "summary": "Die aktualisierten Übungslösungen erweitern den Übungskatalog um redundante Drucküberwachung mit 2-aus-3-Schaltung, Fahrstuhlsteuerung mit Türverriegelung und Besetztzustand, Kompressorsteuerung sowie weitere Schaltungsaufgaben 3.8 und 3.9. [Quelle: 03_1-26_PLT_Lösungen-Übung_Schaltnetze_WS26-27_R04.pptx.pdf, S. 6–20]"
+  },
+  {
+    "id": "plt-dec26-k31-druck",
+    "lecture": "Kap. 3.1 Übung",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Zwei-aus-drei-Drucküberwachung",
+    "summary": "Drei Druckschalter signalisieren Grenzdruck pmax. Das Dosierventil soll schließen, wenn mindestens zwei melden: V1 = PS1·PS2 + PS1·PS3 + PS2·PS3. Fehler- und Sicherheitseigenschaften erläutern. [Quelle: Lösungen Übung Schaltnetze R04, S. 6]"
+  },
+  {
+    "id": "plt-dec26-k31-kompressor",
+    "lecture": "Kap. 3.1 Übung",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Kompressorsteuerung mit Druckgrenzen",
+    "summary": "Die Kompressorsteuerung verwendet Schwellen 2, 3 und 4 bar: p≤2 bar Störlampe; 2–3 bar zwei Kompressoren; 3–4 bar ein Kompressor; über 4 bar aus. Ungültige Sensorbilder als Don’t-care-Zustände prüfen und Tasterfunktion aus der Aufgabenstellung beachten. [Quelle: Lösungen Übung Schaltnetze R04, S. 9–13]"
+  },
+  {
+    "id": "plt-dec26-k32-grundlagen",
+    "lecture": "Kap. 3.2",
+    "chapter": "Schaltwerke",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Finite-State-Machine: Eingabe, Ausgabe und Zustand",
+    "summary": "Anders als Schaltnetze besitzen Schaltwerke einen Zustand und somit Gedächtnis. Ein deterministischer endlicher Automat bildet Eingabefolgen auf Ausgabefolgen ab; Zustandsübergänge hängen von Eingabe und aktuellem Zustand ab. [Quelle: 03_2-26_PLT_Schaltwerke_VL_WS25-26_R03.pptx.pdf, S. 6–11; ältere Folien WS 25/26]"
+  },
+  {
+    "id": "plt-dec26-k32-6tupel",
+    "lecture": "Kap. 3.2",
+    "chapter": "Schaltwerke",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "FSM-Sechstupel und Übergangsfunktionen",
+    "summary": "Formal FSM=(X,Y,Z,z0,ω,δ): Eingabealphabet X, Ausgabealphabet Y, Zustände Z, Startzustand z0, Ausgabefunktion ω und Folgezustandsfunktion δ. Automaten-Graph und Tabelle als Beschreibungen einsetzen. [Quelle: Schaltwerke VL WS25/26, S. 11–14]"
+  },
+  {
+    "id": "plt-dec26-k32-moore",
+    "lecture": "Kap. 3.2",
+    "chapter": "Schaltwerke",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Moore-Automat: Ausgabe hängt vom Zustand ab",
+    "summary": "Moore-Automat: Die Ausgabefunktion hängt nur vom aktuellen Zustand ab (y=ω(z)). Im Graphen die Ausgabe den Zustandsknoten zuordnen und Tabellen mit Eingaben/Übergängen aufstellen. [Quelle: Schaltwerke VL WS25/26, S. 13–24]"
+  },
+  {
+    "id": "plt-dec26-k32-mealy",
+    "lecture": "Kap. 3.2",
+    "chapter": "Schaltwerke",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Mealy-Automat: Ausgabe hängt von Zustand und Eingabe ab",
+    "summary": "Mealy-Automat: Ausgabe y=ω(z,x) hängt vom aktuellen Zustand und von der Eingabe ab. Im Graphen die Ausgaben auf Kanten bzw. Transitionen kennzeichnen; gegenüber Moore kann die Zustandszahl geringer ausfallen. [Quelle: Schaltwerke VL WS25/26, S. 26–29]"
+  },
+  {
+    "id": "plt-dec26-k32-umwandlung",
+    "lecture": "Kap. 3.2",
+    "chapter": "Schaltwerke",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Moore-Mealy-Umwandlung",
+    "summary": "Bei der Umwandlung von Moore nach Mealy Ausgaben auf Transitionen übertragen; von Mealy nach Moore können zusätzliche Zustände nötig sein, um unterschiedliche Ausgaben in Zuständen zu repräsentieren. Vorlesung enthält schrittweise Beispiele. [Quelle: Schaltwerke VL WS25/26, S. 29–36]"
+  },
+  {
+    "id": "plt-dec26-k32-beispiele",
+    "lecture": "Kap. 3.2",
+    "chapter": "Schaltwerke",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Automaten-Beispiele aus der Vorlesung",
+    "summary": "Getränkeautomat und Jalousie helfen, Reihenfolge von Ereignissen und Zustandsgedächtnis zu verstehen; Übung zur Gemischaufbereitung als Moore-Automat anwenden. [Quelle: Schaltwerke VL WS25/26, S. 9–10, 23–24]"
+  },
+  {
+    "id": "plt-dec26-prakt4-aufgabe",
+    "lecture": "Praktikum 4",
+    "chapter": "CODESYS",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Praktikum 4: UND/ODER-Automat mit drei Eingaben",
+    "summary": "Praktikumsaufgabe 4: In CODESYS einen Automaten für zwei binäre Werte (0/1) und anschließende Wahl von UND/ODER programmieren. Bei ungültigen Eingaben Fehler F ausgeben und im aktuellen Zustand bleiben. Nach richtiger Verknüpfung 0/1 ausgeben und Reset ermöglichen. [Quelle: Aufgabe 4.pdf, S. 1–3]"
+  },
+  {
+    "id": "plt-dec26-prakt4-umsetzung",
+    "lecture": "Praktikum 4",
+    "chapter": "CODESYS",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "Ablaufsprache, Structured Text und globale Variablen",
+    "summary": "Der Ablauf mit drei Eingabeschritten kann in AS umgesetzt werden; Schrittaktionen am einfachsten in ST. BOOL-Variablen E_0, E_1, EAND, EOR und Reset sowie globale STRING-Variable Ausgabe deklarieren. AND/OR sind reservierte Schlüsselwörter; E0/E1 ohne Unterstrich vermeiden. Visualisierung mit Tasten und '%s'-Textausgabe sowie Test an WAGO-SPS. [Quelle: Aufgabe 4.pdf, S. 2–4]"
+  },
+  {
+    "id": "plt-dec26-prakt4-projekt",
+    "lecture": "Praktikum",
+    "chapter": "CODESYS",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "title": "CODESYS-Projektdatei als private Referenz",
+    "summary": "Die Datei Maschineüberwachung.project wurde hochgeladen. Ihr Format ist in dieser Umgebung nicht direkt als lesbarer CODESYS-Quelltext auswertbar; daher keine Annahmen über interne Programmbausteine oder Funktionsprüfung. Projektdatei bleibt privat, nicht auf öffentlichem GitHub. [Quelle: Nutzerdatei Maschineüberwachung.project]"
   }
 ];
