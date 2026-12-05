@@ -1,50 +1,99 @@
 window.MODULE_DATA.plan=[
   {
+    "id": "eneff-dec-hydraulik",
+    "when": "07.01.2027, 13:00–15:00",
+    "task": "Ersatztermin Hydraulik: Vier Heizkörper, Ventilvoreinstellung, Wärmebilder, Volumenstromberechnung, Pumpenkennlinie sowie Heizlast und BHKW-Energiebilanz gemäß neuer Versuchsanleitung vorbereiten.",
+    "lecture": "Praktikum",
+    "chapter": "Hydraulik"
+  },
+  {
+    "id": "eneff-dec-hyd-praes",
+    "when": "Noch mit Betreuung klären",
+    "task": "Hydraulik-Versuchsanleitung S. 16 fordert eine Präsentation der Auswertung bei einem zweiten Termin (Messungen, Wärmebilder, Tabellen, Sankey-Diagramm). Klären, wann dieser Termin für eure Gruppe ist, insbesondere nach dem Ersatzlabor.",
+    "lecture": "Praktikum",
+    "chapter": "Auswertung"
+  },
+  {
+    "id": "eneff-dec-wpbericht",
+    "when": "Ab Dezember · Frist noch offen",
+    "task": "Wärmepumpenpraktikum ist bestanden; Gruppen-/Praktikumsbericht soll laut eigener Kursinformation bis Semesterende fertig sein. Konkrete Aufgabenstellung/Abgabetag und vorhandene Messdaten bei nächsten Unterlagen prüfen. Nicht mit dem Hausanalyse-Bericht verwechseln.",
+    "lecture": "Praktikum",
+    "chapter": "Bericht"
+  },
+  {
+    "id": "eneff-dec-jaz",
+    "when": "Lerneinheit · 40 Min.",
+    "task": "Wärmepumpen-VL2: COP und JAZ unterscheiden, Jahresarbeitszahl für Heizung und Warmwasser nach Kursformeln und Tabellen.pdf berechnen; Bivalenzpunkt sowie Betriebskosten verschiedener Betriebsarten erklären.",
+    "lecture": "VL Wärmepumpen II",
+    "chapter": "Rechnen"
+  },
+  {
+    "id": "eneff-dec-hyd-kennlinien",
+    "when": "Lerneinheit · 35 Min.",
+    "task": "Heizkörper-/Pumpenhydraulik: V̇ = Q̇/(ρ·c·Δθ), Kv-Ventileinstellung und Pumpen-/Anlagenkennlinie. Grafische Fragestellungen aus dem Ende der Folien bearbeiten.",
+    "lecture": "VL Heizungshydraulik",
+    "chapter": "Rechnen"
+  },
+  {
+    "id": "eneff-dec-geraet",
+    "when": "Diese Woche · 20 Min.",
+    "task": "Schlafzimmer-Messdaten nach langer Aufzeichnung aus dem Gerät exportieren, Speichergrenze/Lücken ermitteln und Sicherungskopie erstellen.",
+    "lecture": "Hausanalyse",
+    "chapter": "Messung"
+  },
+  {
+    "id": "eneff-dec-hausdaten",
+    "when": "Bis Mitte Dezember · 20 Min.",
+    "task": "Treffen mit Vater der Freundin zur Hausenergieanalyse vereinbaren; Gebäudeart, Baujahr, Heizungsanlage, Flächen und Verbrauchsdaten sowie weitere Messaufgaben besprechen.",
+    "lecture": "Hausanalyse",
+    "chapter": "Organisation"
+  },
+  {
     "id": "ee-w46-messreihe",
-    "when": "10.–13.11.2026",
-    "task": "Langzeitmessung für die Hausenergieanalyse starten, Startzeit notieren und Daten regelmäßig auf Plausibilität kontrollieren. Diese Woche noch keine große Auswertung nötig.",
+    "when": "Testmessung seit 12.11.2026 · auslesen",
+    "task": "Raumluftmessung im Schlafzimmer wurde am 12.11. gestartet, Gerät steht noch dort; Speicher könnte voll sein. Daten möglichst sofort auslesen, Backup sichern, Zeitstempel und Lücken prüfen, erst danach weiteren Messbedarf entscheiden.",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
   {
     "id": "ee-lab-2026-12-03",
-    "when": "03.12.2026 · 13:00–17:00",
-    "task": "Zwei Praktika am selben Tag: Hydraulik 13:00–15:00 Uhr, Wärmepumpe 15:00–17:00 Uhr. Unterlagen und ggf. Antestat rechtzeitig vorbereiten.",
+    "when": "07.01.2027, 13–15 Uhr · Hydraulik-Ersatztermin",
+    "task": "Wärmepumpenpraktikum am 03.12. erfolgreich absolviert; zugehöriger Bericht noch offen, genaue Frist klären. Hydraulik-Praktikum am 03.12. nicht erfolgreich durchgeführt, Ersatztermin 07.01.2027 von 13–15 Uhr. Versuchsanleitung vorab durchgehen.",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
   {
     "id": "ee-pruefung-2027-jan",
-    "when": "25.–29.01.2027 · Klausurwoche",
-    "task": "Schriftliche Energieeffizienz-Klausur in der ersten Prüfungswoche, genauer Tag noch offen. Bis zum 25.01. prüfungsbereit sein; Hausanalyse bis 15.02.2027.",
+    "when": "25.01.2027, 09:00–10:30 · angemeldet",
+    "task": "Verbindliche Energieeffizienz-Klausur am Montag, 25.01.2027, 09:00–10:30 Uhr; bereits angemeldet. 90 Minuten, 50 % Modulgewicht. Vor Januar mit Wärmebedarf, Wärmepumpe, JAZ, Hydraulik und Übungen beginnen.",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
   {
     "id": "eneff-2026-plan-01",
-    "when": "Sofort · 20 Min.",
-    "task": "Prüfungsübersicht lesen: Klausur (50 %) und häusliche Energieanalyse (50 %). Anmeldung/Praktikumstermine in Campusnet und Moodle überprüfen.",
+    "when": "Prüfungsanmeldungen erledigt",
+    "task": "Klausur am 25.01.2027 von 09:00–10:30 Uhr angemeldet und schriftliche Ausarbeitung ebenfalls angemeldet. Prüfungsleistung: 50 % Klausur und 50 % häusliche Energieanalyse. Keine weitere Anmeldung dieser zwei Leistungen einplanen.",
     "lecture": "Organisation",
     "chapter": "Organisation"
   },
   {
     "id": "eneff-2026-plan-02",
-    "when": "Sofort · 25 Min.",
-    "task": "Prüfen, welches Haus/welche Wohnung du eigenständig analysieren kannst und ob dort Verbrauchsabrechnungen oder Zählerstände verfügbar sind. Keine Adress- oder Rechnungsdaten auf GitHub hochladen.",
+    "when": "Offen · Dezember",
+    "task": "Für die Hausenergieanalyse mit dem Vater der Freundin einen Termin vereinbaren und benötigte Gebäudedaten/Verbrauchsabrechnungen sowie weitere Messungen besprechen. Keine personenbezogenen Rechnungsdaten öffentlich hochladen.",
     "lecture": "Hausanalyse",
     "chapter": "Hausanalyse"
   },
   {
     "id": "eneff-2026-plan-03",
     "when": "Aufgabe 1 erledigt",
-    "task": "Aufgabe 1 zur Erprobung der Messgeräte ist abgeschlossen, der Messgerätekoffer ist vorhanden. Für Aufgabe 2 Messintervalle und Positionierung planen.",
+    "task": "Aufgabe 1 und Geräte-Erprobung erledigt. Messgerätekoffer vorhanden, Raumluftmessung seit 12.11. bereits gestartet; jetzt nur noch Auslesen und Qualitätssicherung statt erneuter Messstartplanung.",
     "lecture": "Hausanalyse",
     "chapter": "Hausanalyse"
   },
   {
     "id": "eneff-2026-plan-04",
-    "when": "10.–13.11.2026 · starten",
-    "task": "Aufgabe 2: Raumluftmessung in den nächsten Tagen starten (Temperatur, relative Feuchte, CO₂ mit Zeitstempel). Möglichst ein bis zwei Wochen Daten sammeln und Lüften/Nutzung notieren.",
+    "when": "Messung läuft/lief · Daten sichern",
+    "task": "Testmessung Schlafzimmer seit 12.11. mit voreingestelltem Messintervall gestartet; Speicherstatus unklar. Gespeicherte Zeitreihe exportieren, Temperatur/Feuchte/CO₂ prüfen. Nur bei unzureichenden Daten neue Messung starten.",
     "lecture": "Hausanalyse",
     "chapter": "Hausanalyse"
   },
@@ -99,15 +148,15 @@ window.MODULE_DATA.plan=[
   },
   {
     "id": "eneff-2026-plan-12",
-    "when": "Bei Veröffentlichung · 20 Min.",
-    "task": "Fehlende separate Vorlesungs-/Übungsmaterialien zu Lüftung, Pumpen und Wärmepumpe ergänzen; klausurrelevante Details aus Moodle abgleichen.",
+    "when": "Neue WP-/Hydraulikunterlagen eingearbeitet",
+    "task": "Aktualisierte Wärmepumpen-VL I/II, Heizkörperhydraulik, BWP-Leitfaden, Korrekturfaktorentabellen und Hydraulikpraktikum wurden ergänzt. Falls separat neue Lüftungsfolien verfügbar werden, diese ebenfalls ergänzen.",
     "lecture": "Organisation",
     "chapter": "Organisation"
   },
   {
     "id": "eneff-2026-plan-13",
-    "when": "31.01.2027",
-    "task": "Anmeldeschluss der Prüfungsleistung 'Schriftliche Ausarbeitung' laut Syllabus in Campusnet prüfen und Anmeldung rechtzeitig sicherstellen.",
+    "when": "Anmeldung erledigt",
+    "task": "Anmeldung für die schriftliche häusliche Energieanalyse bereits erfolgt. Der im Syllabus genannte 31.01.2027 war ein Anmeldeschluss, NICHT der Abgabetermin. PDF-Abgabe bleibt 15.02.2027 um 23:59 Uhr.",
     "lecture": "Organisation",
     "chapter": "Organisation"
   },
