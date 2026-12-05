@@ -1,8 +1,71 @@
 window.MODULE_DATA.plan=[
   {
+    "id": "ews-dec-s00",
+    "when": "Speicherung Teil 0 · 20 Min.",
+    "task": "Idealer und realer Speicher, Lade-/Entladeverluste und wichtige Auswahlparameter laut Einführung mündlich erläutern.",
+    "lecture": "Speicherung 0",
+    "chapter": "Grundlagen"
+  },
+  {
+    "id": "ews-dec-s01",
+    "when": "Speicherung Teil 1 · 35 Min.",
+    "task": "Batterietypen, elektrochemischen Aufbau, CC/CV, C-Rate und den Einfluss des Innenwiderstands auf die Entladekurve durchgehen; fünf neue Karteikarten beantworten.",
+    "lecture": "Speicherung 1",
+    "chapter": "Batterien"
+  },
+  {
+    "id": "ews-dec-s01-rechnen",
+    "when": "Speicherung Übung 1 · 40 Min.",
+    "task": "Li-Ionen-Batterie mit 800 mAh und 3,7 V berechnen: Coulomb, ideale Ladezeit, Entladestrom, Nennenergie und Coulomb-Effizienz; danach handschriftliche Musterlösung kontrollieren.",
+    "lecture": "Speicherung Ü1",
+    "chapter": "Rechnen"
+  },
+  {
+    "id": "ews-dec-s02",
+    "when": "Speicherung Teil 2 · 30 Min.",
+    "task": "Last-, Erzeugungs- und Residuallastgänge erklären, Energiedefizite/Überschüsse kennzeichnen und Speicherladung als Fläche unter Leistungs-Zeit-Kurve herleiten.",
+    "lecture": "Speicherung 2",
+    "chapter": "Speicherbedarf"
+  },
+  {
+    "id": "ews-dec-s02-rechnen",
+    "when": "Speicherung Übung 2 · 45 Min.",
+    "task": "Übungsblatt 2: idealen Speicher aus periodischem Last-/Erzeugungsgang dimensionieren, danach η_aus=60 % und nötigen η_ein berücksichtigen. Formel, Vorzeichen und Einheiten sauber begründen.",
+    "lecture": "Speicherung Ü2",
+    "chapter": "Rechnen"
+  },
+  {
+    "id": "ews-dec-s02-wind",
+    "when": "Speicherung Übung 2 · 45 Min.",
+    "task": "Windkraft-Excel mit Onshore/Offshore-Jahresgängen in 2-Stunden-Schritten analysieren; Offshore auf gleiche mittlere Leistung skalieren, Speicherbedarf qualitativ vergleichen und Elektrolyse kritisch diskutieren.",
+    "lecture": "Speicherung Ü2",
+    "chapter": "Windenergie"
+  },
+  {
+    "id": "ews-dec-oral",
+    "when": "Ab Februar 2027 · wöchentlich 30 Min.",
+    "task": "Mündlich-Trainer üben: Wandlung VL 1–6 und Speicherung Teil 0–2. Katalog 'Prüfungsinhalte Wandlungsteil' stammt aus 2024/25 und ist Orientierung, keine verbindliche Prüfungsgarantie.",
+    "lecture": "Mündliche Prüfung",
+    "chapter": "Prüfungstraining"
+  },
+  {
+    "id": "ews-dec-missing",
+    "when": "Bei Veröffentlichung",
+    "task": "Noch ausstehende Vorlesungen 'chemische', 'mechanische' und 'thermische' Speicher (Teile 3–5) hochladen, sofern im WS 2026/27 veröffentlicht; dann Lernsystem weiter ergänzen.",
+    "lecture": "Speicherung",
+    "chapter": "Unterlagen"
+  },
+  {
+    "id": "ews-dec-examdate",
+    "when": "Ende März 2027 · Tag offen",
+    "task": "Sobald die Anmeldung zum März-Block verfügbar ist, den genauen EWS-Prüfungstermin bestätigen und anmelden.",
+    "lecture": "Organisation",
+    "chapter": "Prüfung"
+  },
+  {
     "id": "ews-pruefungswahl-2027",
-    "when": "Ende Januar ODER Ende März 2027",
-    "task": "Mündliche Prüfung dauert 30 Minuten ohne Hilfsmittel. Zwei mögliche Prüfungsblöcke: Ende Januar oder Ende März; Entscheidung erst nach Bekanntgabe der übrigen Klausurtermine treffen.",
+    "when": "Ende März 2027 · Block gewählt",
+    "task": "Mündliche EWS-Prüfung für Ende März 2027 vorgesehen (30 Minuten ohne Hilfsmittel). Genauer Prüfungstag/Uhrzeit noch nicht veröffentlicht. Der Januarblock ist für dich keine Option mehr; mündliche Vorbereitung ab Februar/März einplanen.",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
@@ -141,8 +204,8 @@ window.MODULE_DATA.plan=[
   },
   {
     "id": "ews-plan-speicher",
-    "when": "Ab 16.11.2026",
-    "task": "Beginn Vorlesungsteil Energiespeicherung am 16.11.2026. Neue Materialien bei Erhalt ergänzen und für die mündliche Prüfung einbeziehen.",
+    "when": "Speicherung Teil 0–2 · eingearbeitet",
+    "task": "Der Teil Energiespeicherung ist mit Einführung, Batterietestung, Speicherbedarf/Speicherdimensionierung sowie Übungsblättern 1 und 2 eingearbeitet. Noch keine neuen Spezialvorlesungen zu chemischen, mechanischen und thermischen Speichern (Teile 3–5) vorhanden; bei Erhalt ergänzen.",
     "lecture": "VL 06",
     "chapter": "Organisation"
   }
