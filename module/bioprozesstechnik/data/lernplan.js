@@ -1,22 +1,78 @@
 window.MODULE_DATA.plan=[
   {
+    "id": "bio-dec-protokollfrist",
+    "when": "Jetzt · sehr wichtig",
+    "task": "Mit Praktikumsbetreuung/Moodle die tatsächliche Abgabefrist für das Laborprotokoll prüfen: Skript S. 3 nennt grundsätzlich 2 Wochen nach Labortag bis 23:59 Uhr und ≥50 % zum Bestehen. Terminübersicht enthält Platzhalter; unklar, ob nach erstem oder zweitem Labortermin einzureichen ist.",
+    "lecture": "Praktikum",
+    "chapter": "Abgaben"
+  },
+  {
+    "id": "bio-dec-fotos",
+    "when": "Diese Woche · 10 Min.",
+    "task": "Bilder und vorhandene Messprotokolle des bereits absolvierten ersten Praktikums an die Projektgruppe schicken; Messwerte separat sichern.",
+    "lecture": "Praktikum",
+    "chapter": "Organisation"
+  },
+  {
+    "id": "bio-praktikum-dez15",
+    "when": "15.12.2026 ab 15:00",
+    "task": "Zweites Bio-/Chemie-Laborpraktikum: Sicherheitsunterweisung und notwendige Schutzausrüstung beachten. Direkt danach Auswertung/individuellen Bericht auf Basis des Praktikumsskripts starten.",
+    "lecture": "Praktikum",
+    "chapter": "Labor"
+  },
+  {
+    "id": "bio-praktikum-auswertung",
+    "when": "Nach dem Praktikum · 2 × 45 Min.",
+    "task": "Einzelprotokoll nach Praktikumsskript S. 24–27 erstellen. Messwerttabellen, CSB/TS/TVS, Biogasausbeute, Fehleranalyse und Literaturvergleich; konkrete Abgabefrist sofort überprüfen.",
+    "lecture": "Praktikum",
+    "chapter": "Bericht"
+  },
+  {
+    "id": "bio-kompost-v07",
+    "when": "VL 07 · 45 Min.",
+    "task": "Kompostierungs-Massenbilanz aus VL vom 16.11., F. 31 mithilfe der leeren Vorlage MassenbilanzKompost.pdf rechnen. Die 12.000 Mg Bioabfall + 6.000 Mg Grünabfall gehören nur zur Vorlesungsübung, nicht zum eigenen Fermenterprojekt.",
+    "lecture": "VL 07",
+    "chapter": "Rechnen"
+  },
+  {
+    "id": "bio-sensitiv-v08",
+    "when": "VL 08 · 35 Min.",
+    "task": "Aus der Machbarkeitsstudie 3 Szenarien 8.000/10.000/12.000 Mg/a und Sensitivitäten oTS-Gehalt ±10 % sowie oTS-Abbau ±10 % vorbereiten. Basiseingabedaten und Annahmen offen kennzeichnen (VL 30.11., F. 28).",
+    "lecture": "VL 08",
+    "chapter": "Berechnungen"
+  },
+  {
+    "id": "bio-bericht-formalia",
+    "when": "Bis Ende Dezember · 30 Min.",
+    "task": "Formale Kriterien der Machbarkeitsstudie aus VL 30.11. F. 17–26 mit Projektgruppe abgleichen: Gliederung, Quellen, einheitliche Zitierweise, nummerierte Tabellen/Abbildungen, fachliche Ergebnisdiskussion.",
+    "lecture": "VL 08",
+    "chapter": "Machbarkeit"
+  },
+  {
+    "id": "bio-kolloquium-gesamtkonzept",
+    "when": "Ab Januar · wöchentlich 30 Min.",
+    "task": "Für Kolloquium die gesamte Machbarkeitsstudie kennen, Entscheidungen und abgelehnte Alternativen mündlich begründen (VL 30.11., F. 27).",
+    "lecture": "VL 08",
+    "chapter": "Kolloquium"
+  },
+  {
     "id": "bio-w46-termin",
-    "when": "Bis 12.11.2026",
-    "task": "Dozenten wegen der Kollision der Bio-/Chemie-Praktika am 17.11. und 15.12. mit der Vorlesung kontaktieren: andere Termine und mögliche Berichts-/Protokollpflicht klären.",
+    "when": "Erledigt",
+    "task": "Dozent wegen Praktikumsüberschneidung kontaktiert. Praktikum 1 inzwischen absolviert, Praktikum 2 bestätigt am 15.12.2026 ab 15 Uhr; keine Vorlesungskollision mehr.",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
   {
     "id": "bio-w46-gruppe",
-    "when": "Bis 15.11.2026",
-    "task": "Erstes Gruppentreffen für die Machbarkeitsstudie vereinbaren (30–45 Min.), Aufgaben verteilen und interne Zwischenziele festlegen.",
+    "when": "Erledigt",
+    "task": "Die Projektgruppe ist gebildet, die Machbarkeitsstudie ist strukturiert und die Aufgaben sind verteilt. Dein Schwerpunkt ist Kapitel Berechnungen (Massen-/Energiebilanz, Biogas, Auslegung und Wirtschaftlichkeit).",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
   {
     "id": "bio-termine-praktikum",
-    "when": "17.11. und 15.12.2026 · vorläufig",
-    "task": "Bio-/Chemie-Praktika vorgesehen, jedoch Überschneidung mit Vorlesung. Bis zur Rückmeldung des Dozenten keine bestätigte Teilnahmezeit oder Abgabefrist annehmen.",
+    "when": "15.12.2026 ab 15 Uhr · bestätigt",
+    "task": "Erstes Bio-/Chemie-Praktikum absolviert. Zweiter Termin am 15.12.2026 ab 15 Uhr, ohne Vorlesungsüberschneidung. Fotos vom ersten Termin an die Gruppe schicken. Berichtspflicht und genaue Protokollfrist mit Betreuung klären.",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
@@ -36,8 +92,8 @@ window.MODULE_DATA.plan=[
   },
   {
     "id": "bioprozesstechnik-v01-plan-2",
-    "when": "Diese Woche · Projektstart",
-    "task": "Projektgruppe ist gebildet; erstes Treffen vereinbaren, Aufgabenstellung und benötigte Daten besprechen und Verantwortlichkeiten festlegen. Inhaltliche Arbeit steht noch am Anfang.",
+    "when": "Projekt strukturiert",
+    "task": "Projektaufteilung ist erfolgt: Du bearbeitest Berechnungen. Mengenbasis laut offizieller Aufgabenstellung 8.000–12.000 Mg/a kommunaler Bioabfälle; 10.000 Mg/a zunächst als Basisannahme. Keine zusätzlichen landwirtschaftlichen Grünabfälle im Fermenter vorgesehen. Zweistufig, kontinuierlich, mesophile Nassvergärung gemäß Gruppenkonzept.",
     "lecture": "VL 01",
     "chapter": "Vorlesung 01"
   },
