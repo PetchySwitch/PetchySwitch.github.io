@@ -1,8 +1,8 @@
 window.MODULE_DATA.plan=[
   {
     "id": "bio-dec-protokollfrist",
-    "when": "Jetzt · sehr wichtig",
-    "task": "Mit Praktikumsbetreuung/Moodle die tatsächliche Abgabefrist für das Laborprotokoll prüfen: Skript S. 3 nennt grundsätzlich 2 Wochen nach Labortag bis 23:59 Uhr und ≥50 % zum Bestehen. Terminübersicht enthält Platzhalter; unklar, ob nach erstem oder zweitem Labortermin einzureichen ist.",
+    "when": "Nach 15.12.2026 · genaue Frist prüfen",
+    "task": "Beide zusammengehörigen Bio-/Chemie-Praktikumstermine werden in einem einzigen gemeinsamen Praktikumsbericht dokumentiert (von dir bestätigt). Zweiter Termin am 15.12.2026 ab 15 Uhr. Das Skript nennt grundsätzlich zwei Wochen ab Labortag bis 23:59 Uhr; genaue Abgabefrist für den kombinierten Bericht in Moodle/bei Betreuung bestätigen.",
     "lecture": "Praktikum",
     "chapter": "Abgaben"
   },
@@ -23,7 +23,7 @@ window.MODULE_DATA.plan=[
   {
     "id": "bio-praktikum-auswertung",
     "when": "Nach dem Praktikum · 2 × 45 Min.",
-    "task": "Einzelprotokoll nach Praktikumsskript S. 24–27 erstellen. Messwerttabellen, CSB/TS/TVS, Biogasausbeute, Fehleranalyse und Literaturvergleich; konkrete Abgabefrist sofort überprüfen.",
+    "task": "Einen gemeinsamen Bericht für beide Bio-/Chemie-Praktikumstermine erstellen (nicht je Termin einen). Messwerttabellen, CSB/TS/TVS, Biogasausbeute, Fehleranalyse und Literaturvergleich nach Praktikumsskript S. 24–27; konkrete Abgabefrist nach 15.12. prüfen.",
     "lecture": "Praktikum",
     "chapter": "Bericht"
   },
@@ -72,7 +72,7 @@ window.MODULE_DATA.plan=[
   {
     "id": "bio-termine-praktikum",
     "when": "15.12.2026 ab 15 Uhr · bestätigt",
-    "task": "Erstes Bio-/Chemie-Praktikum absolviert. Zweiter Termin am 15.12.2026 ab 15 Uhr, ohne Vorlesungsüberschneidung. Fotos vom ersten Termin an die Gruppe schicken. Berichtspflicht und genaue Protokollfrist mit Betreuung klären.",
+    "task": "Praktikum 1 absolviert; Praktikum 2 am 15.12.2026 ab 15 Uhr bestätigt. Fotos vom ersten Termin an die Gruppe schicken. Beide Termine gehören zu einem gemeinsamen Praktikumsbericht; Abgabetermin noch bestätigen.",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
