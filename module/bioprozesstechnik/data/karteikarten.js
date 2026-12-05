@@ -259,5 +259,126 @@ window.MODULE_DATA.flashcards=[
     "difficulty": "mittel",
     "front": "Welche drei Leistungskennzahlen sollst du nach Leitfaden Kapitel 2.3.2 prüfen?",
     "back": "Produktivität, Ausbeute und Abbaugrad; inklusive Bezugsgrößen und Einfluss der Raumbelastung. [VL 06, F. 10]"
+  },
+  {
+    "id": "bio-2026-v07-card-01",
+    "lecture": "VL 07",
+    "chapter": "Gärrest",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche drei grundsätzlichen Anforderungen nennt die Vorlesung für eine Gärrestausbringung?",
+    "back": "Hygienische Unbedenklichkeit (seuchen- und phytohygienisch), biologische Stabilität und Einhaltung von Schadstoff-/Parametergrenzen. [VL 07, F. 3]"
+  },
+  {
+    "id": "bio-2026-v07-card-02",
+    "lecture": "VL 07",
+    "chapter": "Kompostierung",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Warum muss eine Rottemiete belüftet werden?",
+    "back": "O2-Nachlieferung für Mikroorganismen, CO2-Austrag, Trocknung bzw. Feuchtesteuerung und Vermeidung von Wärmestau. [VL 07, F. 12–14]"
+  },
+  {
+    "id": "bio-2026-v07-card-03",
+    "lecture": "VL 07",
+    "chapter": "Kompostierung",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche drei Rottephasen nennt die Vorlesung?",
+    "back": "Abbauphase, Umbauphase und Aufbauphase; im Verlauf wird der Kompost stabilisiert. [VL 07, F. 15–18]"
+  },
+  {
+    "id": "bio-2026-v07-card-04",
+    "lecture": "VL 07",
+    "chapter": "Kompostierung",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Rottegrade sind typischerweise Frisch- bzw. Fertigkompost?",
+    "back": "Frischkompost II und III, Fertigkompost IV und V; Substratkompost wird Rottegrad V zugeordnet. [VL 07, F. 19–20]"
+  },
+  {
+    "id": "bio-2026-v07-card-05",
+    "lecture": "VL 07",
+    "chapter": "Bilanzierung",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Eingangsströme nennt das Kompostierungs-Rechenbeispiel?",
+    "back": "12.000 Mg/a Bioabfall und 6.000 Mg/a Grünabfall. Das ist eine eigene Übung zur belüfteten Kompostierung, nicht eure Vergärungsannahme. [VL 07, F. 31]"
+  },
+  {
+    "id": "bio-2026-v07-card-06",
+    "lecture": "VL 07",
+    "chapter": "Bilanzierung",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Warum darf der 55-%-Abbau aus der Kompostierungsaufgabe nicht ungeprüft auf den Fermenter übertragen werden?",
+    "back": "Der Wert ist für den aeroben Rotteprozess des spezifischen Vorlesungsbeispiels vorgegeben; die anaerobe Vergärung erfordert separat begründete oTS-Abbauraten und Gasbildungsannahmen. [VL 07, F. 31]"
+  },
+  {
+    "id": "bio-2026-v08-card-01",
+    "lecture": "VL 08",
+    "chapter": "Machbarkeit",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Bestandteile sind für den wissenschaftlichen Machbarkeitsbericht unabdingbar?",
+    "back": "Titelseite, Inhaltsverzeichnis, Einleitung, technische Grundlagen, Ergebnisdarstellung mit Auswertung, Fazit/Ausblick und Literaturverzeichnis. [VL 08, F. 18]"
+  },
+  {
+    "id": "bio-2026-v08-card-02",
+    "lecture": "VL 08",
+    "chapter": "Kolloquium",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Muss man im Kolloquium nur den eigenen Bearbeitungsteil kennen?",
+    "back": "Nein. Die gesamte Studie muss verstanden und Entscheidungen, Alternativen und Zusammenhänge müssen begründet werden können. [VL 08, F. 27]"
+  },
+  {
+    "id": "bio-2026-v08-card-03",
+    "lecture": "VL 08",
+    "chapter": "Sensitivität",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche drei Größen variiert die Sensitivitätsaufgabe?",
+    "back": "oTS-Gehalt ±10 %, oTS-Abbau ±10 % und anfallende Bioabfallmenge innerhalb der vorgegebenen Spannbreite. [VL 08, F. 28]"
+  },
+  {
+    "id": "bio-2026-prakt-card-01",
+    "lecture": "Praktikum",
+    "chapter": "Bericht",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Frist nennt das Praktikumsskript für den Laborbericht?",
+    "back": "Grundsätzlich zwei Wochen nach dem Labortag, digital als PDF bis 23:59 Uhr, mit möglichen Feiertagsverlängerungen. Für euren konkreten Labortag und das Zweiterminformat muss die Lehrperson die Frist bestätigen. [Praktikumsskript, S. 3]"
+  },
+  {
+    "id": "bio-2026-prakt-card-02",
+    "lecture": "Praktikum",
+    "chapter": "Bericht",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Messgrößen sind laut Skript besonders wichtig für Biogasausbeute und Wirkungsgrad?",
+    "back": "Gasvolumen und TS/TVS im Zulauf für die Gasausbeute; CSB, TS und TVS im Zu-/Ablauf für die Effizienz. Ergebnisse inklusive Fehlerdiskussion auswerten. [Praktikumsskript, S. 25]"
   }
 ];
