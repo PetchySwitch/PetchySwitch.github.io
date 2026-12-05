@@ -276,5 +276,124 @@ window.MODULE_DATA.quiz=[
     ],
     "correct": 0,
     "explanation": "Die zu lagernde Menge muss aus Lieferprofil und Lagerdauer abgeleitet werden. [VL 06, F. 8–9]"
+  },
+  {
+    "id": "bio-2026-v07-quiz-01",
+    "lecture": "VL 07",
+    "chapter": "Kompostierung",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "q": "Was ist eine Hauptfunktion der Belüftung einer Rottemiete?",
+    "options": [
+      "Sauerstoff nachliefern sowie CO2 und Wärme abführen",
+      "Methan aus der Luft eintragen",
+      "Den Mineralstoffanteil vollständig abbauen"
+    ],
+    "correct": 0,
+    "explanation": "Belüftung unterstützt O2-Versorgung und Austrag von CO2, Wärme sowie Wasser. [VL 07, F. 12–14]"
+  },
+  {
+    "id": "bio-2026-v07-quiz-02",
+    "lecture": "VL 07",
+    "chapter": "Bilanz",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Jahresmengen sind im Kompostierungs-Übungsbeispiel vorgegeben?",
+    "options": [
+      "12.000 Mg Bioabfall und 6.000 Mg Grünabfall",
+      "10.000 Mg Bioabfall ohne Grünabfall",
+      "24.000 Mg Speiseabfall und 12.000 Mg Schlamm"
+    ],
+    "correct": 0,
+    "explanation": "Die beiden Stoffströme gehören nur zur Kompostierungsübung. [VL 07, F. 31]"
+  },
+  {
+    "id": "bio-2026-v07-quiz-03",
+    "lecture": "VL 07",
+    "chapter": "Bilanz",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "q": "Was bedeutet die Angabe GV = 60 % der TS?",
+    "options": [
+      "60 % des Trockenrückstands sind organisch",
+      "60 % der gesamten Frischmasse sind Wasser",
+      "60 % des Bioabfalls sind Metalle"
+    ],
+    "correct": 0,
+    "explanation": "Der Glühverlust bezeichnet in der Übung den organischen Anteil des Trockenrückstands. [VL 07, F. 31]"
+  },
+  {
+    "id": "bio-2026-v08-quiz-01",
+    "lecture": "VL 08",
+    "chapter": "Kolloquium",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "q": "Wie bereitest du dich laut Vorlesung auf das Einzelkolloquium vor?",
+    "options": [
+      "Die gesamte Studie verstehen und Entscheidungen begründen",
+      "Nur den eigenen Text auswendig lernen",
+      "Nur die Literaturangaben lernen"
+    ],
+    "correct": 0,
+    "explanation": "Die Vorlesung verlangt Verständnis des Gesamtkonzepts und der Alternativen. [VL 08, F. 27]"
+  },
+  {
+    "id": "bio-2026-v08-quiz-02",
+    "lecture": "VL 08",
+    "chapter": "Sensitivität",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Veränderung fordert die Vorlesung ausdrücklich zur Untersuchung?",
+    "options": [
+      "oTS-Gehalt und oTS-Abbau jeweils ±10 %",
+      "Ausschließlich Außentemperatur ±30 °C",
+      "Nur Strompreis ±1 %"
+    ],
+    "correct": 0,
+    "explanation": "Folie 28 nennt oTS-Gehalt, oTS-Abbau und die Schwankung der jährlichen Bioabfallmenge. [VL 08, F. 28]"
+  },
+  {
+    "id": "bio-2026-prakt-quiz-01",
+    "lecture": "Praktikum",
+    "chapter": "Bericht",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "q": "Wann muss das Protokoll laut Praktikumsskript grundsätzlich abgegeben werden?",
+    "options": [
+      "Zwei Wochen nach dem Labortag als PDF bis 23:59 Uhr",
+      "Erst unmittelbar vor der März-Klausur",
+      "Ein Jahr nach dem Labortag"
+    ],
+    "correct": 0,
+    "explanation": "Die konkrete Gruppenfrist ist zu klären, weil die Skripttabelle Platzhalter enthält und Feiertagsverlängerungen möglich sind. [Praktikumsskript, S. 3]"
+  },
+  {
+    "id": "bio-2026-prakt-quiz-02",
+    "lecture": "Praktikum",
+    "chapter": "Bericht",
+    "tags": [
+      "Neue Unterlagen"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Auswertung hebt das Skript für den Laborbericht besonders hervor?",
+    "options": [
+      "Biogasausbeute aus Gasvolumen und Zulauf-TS/TVS",
+      "Nur die Farbe der Versuchsgefäße",
+      "Nur die Maschinenstunden der Siebung"
+    ],
+    "correct": 0,
+    "explanation": "Das Skript betont Ausbeute und Effizienz über Gasvolumen, TS/TVS sowie CSB mit Fehlerdiskussion. [Praktikumsskript, S. 25]"
   }
 ];
