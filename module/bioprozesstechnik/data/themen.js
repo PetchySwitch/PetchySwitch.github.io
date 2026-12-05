@@ -274,5 +274,137 @@ window.MODULE_DATA.topics=[
     "difficulty": "mittel",
     "title": "Gärrestbehandlung und Verfahren begründen",
     "summary": "Zu einer vollständigen Machbarkeitsstudie gehört eine begründete Verwertung bzw. Behandlung des Gärrests. Die Vorlesung stellt dies ausdrücklich als offene Entscheidungsfrage. Rechtliche Anforderungen sind anhand der bereitgestellten Bioabfallverordnung und aktueller Regelungen gesondert zu prüfen. [Quelle: VL 06, F. 11; BioAbfV.pdf]"
+  },
+  {
+    "id": "bio-2026-v07-topic-01",
+    "lecture": "VL 07",
+    "chapter": "Gärrestverwertung",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Voraussetzungen für die Ausbringung von Gärrest",
+    "summary": "Vor einer landwirtschaftlichen Verwertung müssen seuchen- und phytohygienische Unbedenklichkeit, biologische Stabilität und Schadstoffgrenzwerte betrachtet werden. Die Vorlesung nennt BioAbfV, DüV, DüMV und EG-Hygieneverordnung als wichtige Regelungsbereiche; aktuelle Rechtsfassungen für die Projektentscheidung getrennt prüfen. [Quelle: 2026_11_16 BPCRT_moodle.pdf, F. 3–6]"
+  },
+  {
+    "id": "bio-2026-v07-topic-02",
+    "lecture": "VL 07",
+    "chapter": "Kompostierung",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Aerober und anaerober Abbau: Kohlenstoffverteilung",
+    "summary": "Die Folien veranschaulichen die Kohlenstoffverteilung beim anaeroben Abbau mit ca. 10 % C im Bakterienzuwachs und 90 % C im Gas (CH4/CO2) sowie beim aeroben Abbau mit ungefähr 50 % C im Biomassezuwachs und 50 % C als CO2. Diese C-Anteile sind keine direkt übertragbaren Gesamtmassenprozente. [Quelle: 2026_11_16 BPCRT_moodle.pdf, F. 7–9]"
+  },
+  {
+    "id": "bio-2026-v07-topic-03",
+    "lecture": "VL 07",
+    "chapter": "Kompostierung",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Rottebedingungen und Rottephasen",
+    "summary": "Aerobe Kompostierung erfordert Sauerstoff, ausreichende Feuchte und Temperaturkontrolle. Belüftung liefert O2, trägt Wasser und CO2 aus und verhindert Wärmestau. In Abbauphase, Umbauphase und Aufbauphase sinkt die Temperatur nach dem Maximum; am Ende entsteht biologisch stabilisierter Kompost. [Quelle: 2026_11_16 BPCRT_moodle.pdf, F. 11–18]"
+  },
+  {
+    "id": "bio-2026-v07-topic-04",
+    "lecture": "VL 07",
+    "chapter": "Kompostierung",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Rottegrade und Kompostarten",
+    "summary": "Die Vorlesung unterscheidet Rottegrade I bis V und die Produktkategorien Frischkompost, Fertigkompost und Substratkompost. Frischkompost wird den Rottegraden II/III und Fertigkompost IV/V zugeordnet. Für eure Nachrotte ist die beabsichtigte spätere Gärrestverwertung maßgeblich. [Quelle: 2026_11_16 BPCRT_moodle.pdf, F. 19–20]"
+  },
+  {
+    "id": "bio-2026-v07-topic-05",
+    "lecture": "VL 07",
+    "chapter": "Rechenübung",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Massenbilanz einer belüfteten Mietenkompostierung",
+    "summary": "Getrenntes Kursbeispiel (nicht automatisch euer Vergärungsfall): 12.000 Mg Bioabfall/a mit TS 40 % und Glühverlust 60 % der TS, dazu 6.000 Mg Grünabfall/a mit TS 60 % und GV 66,7 % der TS; Siebung entfernt 5 Gew.-% des Bioabfalls, Fe-Abtrennung 1 Gew.-% des jeweiligen Stoffstroms, Rotte baut 55 % der Organik ab und Fertigkompost enthält 30 % Wasser. Die Vorlage MassenbilanzKompost.pdf ist ein unausgefülltes Bilanzschema. [Quelle: 2026_11_16 BPCRT_moodle.pdf, F. 31; MassenbilanzKompost.pdf, S. 1]"
+  },
+  {
+    "id": "bio-2026-v07-topic-06",
+    "lecture": "VL 07",
+    "chapter": "Rechenübung",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Dimensionierung eines Kompostlagers",
+    "summary": "Vorlesungsaufgabe: 3.600 Mg Fertigkompost, Schüttdichte 0,5 Mg/m³, trapezförmige Miete mit 20 m Breite, 45° Schüttwinkel und 3,5 m Höhe. Gesucht sind Mietenlänge und Grundfläche. Zuerst Lager-Volumen über Masse/Dichte bestimmen, dann den trapezförmigen Querschnitt geometrisch modellieren. [Quelle: 2026_11_16 BPCRT_moodle.pdf, F. 32]"
+  },
+  {
+    "id": "bio-2026-v08-topic-01",
+    "lecture": "VL 08",
+    "chapter": "Bioabfallverordnung",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Fremdstoffe und rechtlicher Prüfbedarf",
+    "summary": "Die Vorlesung erläutert die Novelle der BioAbfV und die Fremdstoffentfrachtung, einschließlich Kontrollwerten, Sichtkontrolle und Anforderungen an Kunststoffe. Für die Machbarkeitsstudie müssen Eingangskontrolle, Siebung und Abscheidung im Verfahrenskonzept begründet werden; rechtsverbindliche Grenzwerte anhand der gültigen Verordnung prüfen. [Quelle: 2026_11_30 BPCRT_moodle.pdf, F. 9–15]"
+  },
+  {
+    "id": "bio-2026-v08-topic-02",
+    "lecture": "VL 08",
+    "chapter": "Wissenschaftliches Arbeiten",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Formale Anforderungen an die Machbarkeitsstudie",
+    "summary": "Wissenschaftlicher Bericht mit Titelseite, Inhaltsverzeichnis, Einleitung, technischen Grundlagen, Ergebnisdarstellung und Auswertung, Fazit und Literaturverzeichnis. Seiten nummerieren, aussagekräftige Überschriften setzen, Abbildungen/Tabelle nummerieren und im Text erläutern; sachliche Berichtssprache und konsequente Zitierweise nutzen. [Quelle: 2026_11_30 BPCRT_moodle.pdf, F. 16–26]"
+  },
+  {
+    "id": "bio-2026-v08-topic-03",
+    "lecture": "VL 08",
+    "chapter": "Prüfung",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Kolloquium und Sensitivitätsanalyse",
+    "summary": "Beim Kolloquium die gesamte Machbarkeitsstudie kennen, Entscheidungen und Alternativen begründen. Sensitivitätsaufgaben der Vorlesung: oTS-Gehalt des Bioabfalls ±10 %, oTS-Abbau ±10 % und Jahresmenge innerhalb 8.000–12.000 Mg/a variieren; Auswirkungen auf Ergebnis und Anlagenkonzept diskutieren. [Quelle: 2026_11_30 BPCRT_moodle.pdf, F. 27–28]"
+  },
+  {
+    "id": "bio-2026-prakt-topic-01",
+    "lecture": "Praktikum",
+    "chapter": "Laborbericht",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Verbindlicher Aufbau und Bewertungsanforderungen",
+    "summary": "Das Praktikumsskript fordert ein individuelles Protokoll mit Deckblatt, Verzeichnissen, Einleitung, Grundlagen, Durchführung, Ergebnissen/Diskussion, Zusammenfassung, Literatur und Anhang. Der Bericht muss Messwerte und Rechnungen (insbesondere Biogasausbeute bezogen auf Gasvolumen, TS/TVS und Wirkungsgrad anhand CSB/TS/TVS) samt Fehleranalyse enthalten. Abgabe laut Skript grundsätzlich zwei Wochen nach Labortag als PDF bis 23:59 Uhr; Frist für eure zwei Termine mit Betreuung klären. Mindestens 50 % zum Bestehen. [Quelle: BPCRT_Praktikumsskript.pdf, S. 3, 24–27]"
+  },
+  {
+    "id": "bio-2026-prakt-topic-02",
+    "lecture": "Praktikum",
+    "chapter": "Laboranalytik",
+    "tags": [
+      "Neue Unterlagen",
+      "vorlesungsbasiert"
+    ],
+    "difficulty": "mittel",
+    "title": "Messgrößen der Biogasanlage und Abwasseranalytik",
+    "summary": "Laborübungen nennen Überwachung von Gasvolumen/-konzentration, Temperatur, pH und Füllständen sowie Phosphat, CSB, Gesamthärte, Ammonium, Nitrat, Nitrit, TS/TVS und ggf. VFAs. Die spätere Diskussion soll Bedeutung, Umweltrelevanz und Plausibilität der gemessenen Parameter einordnen. [Quelle: BPCRT_Praktikumsskript.pdf, S. 2, 5–6, 24–27]"
   }
 ];
