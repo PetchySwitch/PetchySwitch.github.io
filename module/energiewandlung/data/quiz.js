@@ -672,5 +672,192 @@ window.MODULE_DATA.quiz=[
     ],
     "correct": 2,
     "explanation": "Bei idealer Drosselung bleibt die spezifische Enthalpie konstant. [V06 F. 3, 11]"
+  },
+  {
+    "id": "ews-2627-s00-q1",
+    "lecture": "Speicherung 0",
+    "chapter": "Speicher",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welches Merkmal besitzt ein idealer Speicher laut Einführung?",
+    "options": [
+      "Verlustfreie Speicherung zwischen Ladung und Entladung",
+      "Unbegrenzte Wirkungsgradverluste",
+      "Zwingend chemische Speicherung"
+    ],
+    "correct": 0,
+    "explanation": "Ideal speichert er nach der Aufnahme bis zur Entladung verlustfrei. [Speicher 0, S. 3]"
+  },
+  {
+    "id": "ews-2627-s01-q1",
+    "lecture": "Speicherung 1",
+    "chapter": "Batterien",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wie viele Coulomb entsprechen 800 mAh?",
+    "options": [
+      "2880 C",
+      "800 C",
+      "2,88 C"
+    ],
+    "correct": 0,
+    "explanation": "800 mAh =0,8 Ah, multipliziert mit 3600 s/h. [Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-q2",
+    "lecture": "Speicherung 1",
+    "chapter": "C-Rate",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welcher Strom entspricht 0,5 C bei 800 mAh?",
+    "options": [
+      "0,4 A",
+      "0,8 A",
+      "1,6 A"
+    ],
+    "correct": 0,
+    "explanation": "0,5 × 0,8 A = 0,4 A. [Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-q3",
+    "lecture": "Speicherung 1",
+    "chapter": "Ladezeit",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wie lange dauert ideal die Ladung einer 800-mAh-Batterie von 70 % auf 100 % bei 0,3 A?",
+    "options": [
+      "48 Minuten",
+      "80 Minuten",
+      "2 Stunden"
+    ],
+    "correct": 0,
+    "explanation": "240 mAh / 300 mA = 0,8 h = 48 Minuten. [Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-q4",
+    "lecture": "Speicherung 1",
+    "chapter": "Kapazität",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Energie entspricht ideal 800 mAh bei 3,7 V mittlerer Zellspannung?",
+    "options": [
+      "2,96 Wh",
+      "29,6 Wh",
+      "0,296 Wh"
+    ],
+    "correct": 0,
+    "explanation": "0,8 Ah × 3,7 V = 2,96 Wh. [Übung 1, S. 1]"
+  },
+  {
+    "id": "ews-2627-s01-q5",
+    "lecture": "Speicherung 1",
+    "chapter": "Batterien",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Was passiert bei höherer Entladerate tendenziell?",
+    "options": [
+      "Spannungsabfall und frühere Abschaltung",
+      "Immer höherer nutzbarer Energieinhalt",
+      "Innenwiderstand wird null"
+    ],
+    "correct": 0,
+    "explanation": "Innenwiderstand und Transportlimitierung senken den nutzbaren Entladebereich. [Speicher 1, S. 13–14]"
+  },
+  {
+    "id": "ews-2627-s02-q1",
+    "lecture": "Speicherung 2",
+    "chapter": "Residuallast",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Bei welcher Residuallast liegt Energieüberschuss vor?",
+    "options": [
+      "Negativ: P_L − P_E < 0",
+      "Positiv: P_L − P_E > 0",
+      "Nur wenn beide Leistungen null sind"
+    ],
+    "correct": 0,
+    "explanation": "Erzeugung übersteigt Last bei negativer Residuallast. [Speicher 2, S. 5]"
+  },
+  {
+    "id": "ews-2627-s02-q2",
+    "lecture": "Speicherung 2",
+    "chapter": "Leistung/Energie",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "3 MW Erzeugungsleistung während einer Stunde entsprechen welcher Energie?",
+    "options": [
+      "3 MWh",
+      "3 MW/h",
+      "3 kWh"
+    ],
+    "correct": 0,
+    "explanation": "E=P·t = 3 MW × 1 h = 3 MWh. [Speicher 2, S. 3]"
+  },
+  {
+    "id": "ews-2627-s02-q3",
+    "lecture": "Speicherung 2",
+    "chapter": "Dimensionierung",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Größe bestimmt die Mindest-Energiekapazität eines idealen Speichers bei ausgeglichenem periodischem Lastgang?",
+    "options": [
+      "Spannweite des kumulierten Energiesaldos",
+      "Nur die maximale Momentanleistung",
+      "Nur die Jahresenergie der Verbraucher"
+    ],
+    "correct": 0,
+    "explanation": "Aus Integration der Residuallast den maximalen Speicherstandsbereich bestimmen. [Speicher 2, S. 10–11]"
+  },
+  {
+    "id": "ews-2627-s02-q4",
+    "lecture": "Speicherung 2",
+    "chapter": "Technologien",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Was wird mit dem Ragone-Diagramm verglichen?",
+    "options": [
+      "Spezifische Leistung und spezifische Energie",
+      "Gasdruck und Brennwert",
+      "Dampftemperatur und pH-Wert"
+    ],
+    "correct": 0,
+    "explanation": "Leistungs- und Energiedichten verschiedener Speicher. [Speicher 2, S. 14–15]"
+  },
+  {
+    "id": "ews-2627-s02-q5",
+    "lecture": "Speicherung Ü2",
+    "chapter": "Windenergie",
+    "tags": [
+      "Speicherung WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wozu wird die Offshore-Windleistung in der Übung skaliert?",
+    "options": [
+      "Zum Vergleich von Schwankungen bei gleicher mittlerer Erzeugungsleistung",
+      "Um den Wind auf null zu setzen",
+      "Um die Zahl der Stunden zu halbieren"
+    ],
+    "correct": 0,
+    "explanation": "Gleicher Mittelwert ermöglicht faireren Vergleich des Speicherbedarfs. [Übung 2, S. 2]"
   }
 ];
