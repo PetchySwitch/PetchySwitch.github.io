@@ -236,5 +236,167 @@ window.MODULE_DATA.quiz=[
     ],
     "correct": 1,
     "explanation": "Die Aufgabenstellung warnt davor, Strom- und Wärmeendenergien einfach zu addieren. [Hausanalyse A2, S. 5]"
+  },
+  {
+    "id": "eneff-dec26-wp-v1-q1",
+    "lecture": "Wärmepumpe",
+    "chapter": "Kreisprozess",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "In welchem Bauteil nimmt das Kältemittel die Umweltwärme auf?",
+    "options": [
+      "Verdampfer",
+      "Verflüssiger",
+      "Expansionsventil"
+    ],
+    "correct": 0,
+    "explanation": "Im Verdampfer nimmt das Kältemittel Wärme bei niedriger Temperatur auf. [Wärmepump.pdf, S. 7]"
+  },
+  {
+    "id": "eneff-dec26-wp-v1-q2",
+    "lecture": "Wärmepumpe",
+    "chapter": "Kennzahlen",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Größe beschreibt die direkte Klimawirkung eines freigesetzten Kältemittels?",
+    "options": [
+      "GWP",
+      "COP",
+      "Kv-Wert"
+    ],
+    "correct": 0,
+    "explanation": "GWP ist eine Kältemittel-Klimakennzahl, COP dagegen eine Leistungszahl. [Wärmepump.pdf, S. 49–50]"
+  },
+  {
+    "id": "eneff-dec26-wp-v2-q1",
+    "lecture": "Wärmepumpe",
+    "chapter": "Kennzahlen",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welcher Ausdruck beschreibt die Jahresarbeitszahl?",
+    "options": [
+      "Abgegebene Wärmeenergie / aufgenommene elektrische Energie",
+      "Elektrische Leistung / erzeugte Wärmeleistung",
+      "Vorlauftemperatur / Rücklauftemperatur"
+    ],
+    "correct": 0,
+    "explanation": "Die JAZ vergleicht Wärmearbeit mit zugeführter elektrischer Arbeit über längere Zeit. [Wärmepumpen VL2, S. 2, 7]"
+  },
+  {
+    "id": "eneff-dec26-wp-v2-q2",
+    "lecture": "Wärmepumpe",
+    "chapter": "Systembetrieb",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Was bezeichnet bivalente Betriebsweise?",
+    "options": [
+      "Wärmepumpe zusammen mit zusätzlichem Wärmeerzeuger",
+      "Zwei Heizkreise ohne Wärmeerzeuger",
+      "Dauerbetrieb ausschließlich über einen Verdichter"
+    ],
+    "correct": 0,
+    "explanation": "Ein zweiter Wärmeerzeuger deckt je nach Betriebsstrategie einen Teil der Heizlast. [Wärmepumpen VL2, S. 26–38]"
+  },
+  {
+    "id": "eneff-dec26-wp-v2-q3",
+    "lecture": "Wärmepumpe",
+    "chapter": "Tabellen",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welchem Zweck dienen die Korrekturfaktoren in Tabellen.pdf?",
+    "options": [
+      "JAZ-Abschätzung für abweichende Betriebs-/Auslegungsbedingungen",
+      "Umrechnung von Strom in Masse",
+      "Kalibrierung der CO2-Raumluftsensoren"
+    ],
+    "correct": 0,
+    "explanation": "Die Tabellen enthalten Korrekturfaktoren, die im Verfahren der Wärmepumpen-VL2 eingesetzt werden. [Wärmepumpen VL2, S. 39–61]"
+  },
+  {
+    "id": "eneff-dec26-hyd-q1",
+    "lecture": "Hydraulik",
+    "chapter": "Pumpen",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wo befindet sich der Betriebspunkt einer Umwälzpumpe?",
+    "options": [
+      "Am Schnittpunkt von Pumpen- und Anlagenkennlinie",
+      "Bei der maximal möglichen Drehzahl unabhängig von der Anlage",
+      "Am Scheitelpunkt der Wärmebedarfskennlinie"
+    ],
+    "correct": 0,
+    "explanation": "Hydraulischer Betriebspunkt ist der Kennlinienschnittpunkt. [Heizkörper-Hydraulik VG, S. 55]"
+  },
+  {
+    "id": "eneff-dec26-hyd-q2",
+    "lecture": "Hydraulik",
+    "chapter": "Berechnung",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wie berechnet man den Wasser-Volumenstrom aus Heizleistung und Spreizung?",
+    "options": [
+      "Q̇/(ρ·c·Δθ)",
+      "Q̇·ρ·c·Δθ",
+      "ρ/(c·Q̇)"
+    ],
+    "correct": 0,
+    "explanation": "Die Formel steht im Praktikumsskript unter 2.2. [Hydraulikpraktikum, S. 4]"
+  },
+  {
+    "id": "eneff-dec26-hyd-q3",
+    "lecture": "Hydraulik",
+    "chapter": "Versuch",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Was wird beim Hydraulikpraktikum vor und nach dem Abgleich verglichen?",
+    "options": [
+      "Die Wärmebilder und Temperaturverteilung der Heizkörper",
+      "Die Kältemittel-GWP-Faktoren",
+      "Die Gaszusammensetzung im Biofermenter"
+    ],
+    "correct": 0,
+    "explanation": "Die Versuchsanleitung fordert Wärmebilder vor und nach der Ventileinstellung. [Hydraulikpraktikum, S. 4]"
+  },
+  {
+    "id": "eneff-dec26-hyd-q4",
+    "lecture": "Hydraulik",
+    "chapter": "Auswertung",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Form der Ergebnisvorstellung nennt die Hydraulik-Versuchsanleitung?",
+    "options": [
+      "Präsentation an einem zweiten Termin",
+      "Nur eine mündliche Kurzfrage ohne Messwerte",
+      "Keine Auswertung"
+    ],
+    "correct": 0,
+    "explanation": "Eine Präsentation mit Messungen, Wärmebildern und Sankey-Diagrammen. [Hydraulikpraktikum, S. 16]"
   }
 ];
