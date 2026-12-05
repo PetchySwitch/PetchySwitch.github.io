@@ -344,5 +344,203 @@ window.MODULE_DATA.quiz=[
       "WS 2026/27"
     ],
     "difficulty": "mittel"
+  },
+  {
+    "id": "plt-dec26-k31-q1",
+    "lecture": "Kap. 3.1",
+    "chapter": "Logik",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Funktion setzt sich beim 2-aus-3-Druckwächter durch?",
+    "options": [
+      "PS1·PS2 + PS1·PS3 + PS2·PS3",
+      "PS1 + PS2 + PS3",
+      "PS1·PS2·PS3"
+    ],
+    "correct": 0,
+    "explanation": "Ventilschließen bei mindestens 2 von 3 Druckmeldern. [Übung Schaltnetze R04, S. 6]"
+  },
+  {
+    "id": "plt-dec26-k31-q2",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wozu dienen Don’t-care-Zustände in der Logikminimierung?",
+    "options": [
+      "Nicht auftretende/unbestimmte Zustände können zur Vereinfachung genutzt werden",
+      "Sie müssen immer 1 sein",
+      "Sie verbieten jede Vereinfachung"
+    ],
+    "correct": 0,
+    "explanation": "Nicht relevante Kombinationen können als 0 oder 1 zur Minimierung verwendet werden. [Übung Schaltnetze R04, S. 8–13]"
+  },
+  {
+    "id": "plt-dec26-k31-q3",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wann zeigt Kompressorübung 3.7 die Störlampe?",
+    "options": [
+      "p ≤ 2 bar",
+      "3 < p < 4 bar",
+      "p > 4 bar"
+    ],
+    "correct": 0,
+    "explanation": "Bei zu niedrigem Druck unter/gleich Grenzwert 2 bar. [Übung Schaltnetze R04, S. 9]"
+  },
+  {
+    "id": "plt-dec26-k32-q1",
+    "lecture": "Kap. 3.2",
+    "chapter": "FSM",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Größe besitzen Schaltwerke im Unterschied zu Schaltnetzen?",
+    "options": [
+      "Einen internen Zustand",
+      "Immer einen analogen Eingang",
+      "Immer eine Batterie"
+    ],
+    "correct": 0,
+    "explanation": "Schaltwerke besitzen Zustand/Gedächtnis. [Schaltwerke VL, S. 7–13]"
+  },
+  {
+    "id": "plt-dec26-k32-q2",
+    "lecture": "Kap. 3.2",
+    "chapter": "Moore",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wovon hängt die Ausgabe eines Moore-Automaten ab?",
+    "options": [
+      "Vom aktuellen Zustand",
+      "Nur von der aktuellen Eingabe",
+      "Nur von der Uhrzeit"
+    ],
+    "correct": 0,
+    "explanation": "Ausgabefunktion ω(z). [Schaltwerke VL, S. 13–17]"
+  },
+  {
+    "id": "plt-dec26-k32-q3",
+    "lecture": "Kap. 3.2",
+    "chapter": "Mealy",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Wovon hängt die Ausgabe eines Mealy-Automaten ab?",
+    "options": [
+      "Vom Zustand und der Eingabe",
+      "Ausschließlich vom Zustand",
+      "Ausschließlich von der Energieversorgung"
+    ],
+    "correct": 0,
+    "explanation": "Ausgabefunktion ω(z,x). [Schaltwerke VL, S. 26–29]"
+  },
+  {
+    "id": "plt-dec26-k32-q4",
+    "lecture": "Kap. 3.2",
+    "chapter": "FSM",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Was bezeichnet δ bei der Definition einer FSM?",
+    "options": [
+      "Zustandsübergangsfunktion",
+      "Elektrische Leistung",
+      "Zusatzspannung"
+    ],
+    "correct": 0,
+    "explanation": "δ berechnet den Folgezustand. [Schaltwerke VL, S. 11]"
+  },
+  {
+    "id": "plt-dec26-prakt4-q1",
+    "lecture": "Praktikum 4",
+    "chapter": "CODESYS",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Eingabereihenfolge verlangt der UND/ODER-Automat?",
+    "options": [
+      "Wert 1, Wert 2, UND/ODER",
+      "UND/ODER, Wert 1, Wert 2",
+      "Reset, UND, ODER"
+    ],
+    "correct": 0,
+    "explanation": "Drei aufeinanderfolgende Schritte. [Aufgabe 4, S. 2]"
+  },
+  {
+    "id": "plt-dec26-prakt4-q2",
+    "lecture": "Praktikum 4",
+    "chapter": "Fehler",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Was soll der Automat bei falscher Eingabe tun?",
+    "options": [
+      "Fehler anzeigen und im Zustand bleiben",
+      "Immer zurück auf Start springen",
+      "Einen zufälligen Wert ausgeben"
+    ],
+    "correct": 0,
+    "explanation": "Das Blatt fordert Ausgabe F und Verbleib im Zustand. [Aufgabe 4, S. 2]"
+  },
+  {
+    "id": "plt-dec26-prakt4-q3",
+    "lecture": "Praktikum 4",
+    "chapter": "Programmierung",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welche Bezeichner dürfen in CODESYS nicht direkt als eigene Variablen verwendet werden?",
+    "options": [
+      "AND und OR",
+      "EAND und EOR",
+      "E_0 und E_1"
+    ],
+    "correct": 0,
+    "explanation": "AND und OR sind reservierte Wörter. [Aufgabe 4, S. 2]"
+  },
+  {
+    "id": "plt-dec26-prakt4-q4",
+    "lecture": "Praktikum 4",
+    "chapter": "Visualisierung",
+    "tags": [
+      "Neue Unterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "q": "Welcher Textplatzhalter dient zur Ausgabe einer STRING-Variablen?",
+    "options": [
+      "%s",
+      "%f",
+      "%d"
+    ],
+    "correct": 0,
+    "explanation": "Das Skript nutzt '%s' für STRING-Ausgabe. [Aufgabe 4, S. 4]"
   }
 ];
