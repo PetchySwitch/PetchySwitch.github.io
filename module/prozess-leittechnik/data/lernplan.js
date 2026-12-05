@@ -1,15 +1,57 @@
 window.MODULE_DATA.plan=[
   {
+    "id": "plt-new-schaltnetze",
+    "when": "Einheit · 35 Min.",
+    "task": "Kap. 3.1 aus vollständiger Vorlesung R03 wiederholen: Boolesche Algebra, Wahrheitstabellen, KDNF/KKNF, De Morgan, KV- und Quine-McCluskey-Minimierung.",
+    "lecture": "Kap. 3.1",
+    "chapter": "Schaltnetze"
+  },
+  {
+    "id": "plt-new-ueb",
+    "when": "Einheit · 40 Min.",
+    "task": "Erweiterte Übungslösungen R04: 2-aus-3-Drucküberwachung, Fahrstuhlsteuerung, Kompressoren und Aufgaben 3.8/3.9 durchgehen; zuerst eigene Wahrheitstabelle versuchen.",
+    "lecture": "Kap. 3.1",
+    "chapter": "Übungen"
+  },
+  {
+    "id": "plt-new-moore",
+    "when": "Einheit · 30 Min.",
+    "task": "Kapitel 3.2 Moore: FSM-Sechstupel, Zustandsgraph, Übergangstabelle und vom Zustand abhängige Ausgabe zeichnen; Gemischaufbereitung als Beispiel.",
+    "lecture": "Kap. 3.2",
+    "chapter": "Schaltwerke"
+  },
+  {
+    "id": "plt-new-mealy",
+    "when": "Einheit · 30 Min.",
+    "task": "Kapitel 3.2 Mealy: Ausgabe aus Zustand und Eingabe, Kantenausgaben, Moore↔Mealy-Vergleich und Umwandlungsaufgaben erklären.",
+    "lecture": "Kap. 3.2",
+    "chapter": "Schaltwerke"
+  },
+  {
+    "id": "plt-new-prakt4",
+    "when": "Bereits bestanden · Wiederholung optional",
+    "task": "Praktikum Aufgabe 4 (UND/ODER-Automat, AS + ST, globale BOOL/STRING-Variablen, Reset, WAGO-SPS-Visualisierung) ist mit dem bestandenen vierten PLT-Praktikum erledigt. Private Datei Maschineüberwachung.project bleibt lokal; keine Abgabe.",
+    "lecture": "Praktikum 4",
+    "chapter": "CODESYS"
+  },
+  {
+    "id": "plt-new-a4",
+    "when": "Ab Januar · wöchentlich 20 Min.",
+    "task": "Handschriftliche DIN-A4-Prüfungshilfe um Vergleich Schaltnetz/Schaltwerk, FSM-Tupel, Moore/Mealy, KV-Minimierung und Schaltungsaufgaben erweitern.",
+    "lecture": "Prüfung",
+    "chapter": "Stichwortsammlung"
+  },
+  {
     "id": "plt-gruppe1-2026-11-13",
-    "when": "13.11.2026 · 14:05–17:30",
-    "task": "Prozessleittechnik-Praktikum Gruppe 1, Termin 3 von 6, BOT 03.113. Kein Protokoll/Programm vorher oder nachher abzugeben.",
+    "when": "Bestanden",
+    "task": "Praktikum 3 vom 13.11.2026 erfolgreich bestanden. Vier von sechs PLT-Praktika sind absolviert. Keine externen Abgaben nötig.",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
   {
     "id": "plt-gruppe1-2026-12-04",
-    "when": "04.12.2026 · 14:05–17:30",
-    "task": "Prozessleittechnik-Praktikum Gruppe 1, Termin 4 von 6, BOT 03.113. Aufgaben freiwillig zu Hause vorbereiten.",
+    "when": "Bestanden",
+    "task": "Praktikum 4 vom 04.12.2026 erfolgreich bestanden. Vier von sechs PLT-Praktika sind absolviert. Keine externen Abgaben nötig.",
     "lecture": "Aktuelle Planung",
     "chapter": "Organisation & Termine"
   },
@@ -50,8 +92,8 @@ window.MODULE_DATA.plan=[
   },
   {
     "id": "plt-2026-plan-01",
-    "when": "13.11.2026 · Gruppe 1",
-    "task": "Gruppe 1: Termine am 09.10. und 30.10. erfolgreich absolviert. Nächster Termin 13.11., 14:05–17:30 Uhr, BOT 03.113. Vorher Aufgabenblatt lesen und wenn sinnvoll in CODESYS vorbereiten; keine Abgabe.",
+    "when": "Stand 05.12.2026 · 4/6 bestanden",
+    "task": "Gruppe 1: Praktika 1–4 (09.10., 30.10., 13.11. und 04.12.) bestanden. Es fehlen Praktikum 5 am 18.12.2026 und Praktikum 6 am 15.01.2027, je 14:05–17:30 Uhr BOT 03.113. Keine Berichte/Programme außerhalb des Praktikums abzugeben.",
     "lecture": "Praktikum",
     "chapter": "Praktikum"
   },
@@ -120,8 +162,8 @@ window.MODULE_DATA.plan=[
   },
   {
     "id": "plt-2026-plan-11",
-    "when": "Vor nächstem Praktikum · 25 Min.",
-    "task": "Aufgabenblatt für den nächsten Termin lesen; Maschinenbedienung/Totmannüberwachung, Quittierung und Umlaufzähler bei Bedarf als Ablaufplan vorbereiten. Aufgabenbearbeitung vor Ort möglich.",
+    "when": "Vor 18.12.2026 · freiwillig",
+    "task": "Für das fünfte PLT-Praktikum am 18.12.2026 das dazugehörige Aufgabenblatt lesen, sobald verfügbar. Praktikum 4 (UND/ODER-Automat) ist mit dem bereits bestandenen vierten Termin erledigt; eine Wiederholung ist nur bei Bedarf sinnvoll.",
     "lecture": "Praktikum",
     "chapter": "Praktikum"
   },
@@ -134,15 +176,15 @@ window.MODULE_DATA.plan=[
   },
   {
     "id": "plt-2026-plan-13",
-    "when": "Ab 16.11.2026",
-    "task": "Neue Fachfolien zu Moore-/Mealy-Automaten und danach Petri-Netzen, Feldbussen, Sensoren/Aktoren und Regelung ergänzen.",
+    "when": "Kapitel 3.2 eingearbeitet",
+    "task": "Neue Schaltwerke-Folien (Moore/Mealy), komplette Schaltnetze-Folien, zusätzliche Übungslösungen und Praktikum Aufgabe 4 wurden eingearbeitet. Ausstehende aktuelle Kapitel 3.3 Petri-Netze, 4 Feldbusse, 5 Sensoren/Aktoren und 6 Regelung bei Erhalt ergänzen.",
     "lecture": "Ausblick",
     "chapter": "Ausblick"
   },
   {
     "id": "plt-2026-plan-14",
-    "when": "15.–19.03.2027 · Klausur",
-    "task": "Die 120-minütige schriftliche Klausur ist für 15.–19.03.2027 angekündigt; genauer Tag noch offen. Bis zum 15.03. prüfungsbereit sein. Handschriftliche A4-Stichwortsammlung vorbereiten.",
+    "when": "17.03.2027 · 09:00–11:00 · angemeldet",
+    "task": "Schriftliche PLT-Klausur am Mittwoch, 17.03.2027 von 09:00 bis 11:00 Uhr (120 Minuten); Anmeldung erfolgt. Bestehen aller sechs Praktika als Voraussetzung. Eine beidseitige handschriftliche DIN-A4-Stichwortsammlung für die Prüfung vorbereiten.",
     "lecture": "Prüfung",
     "chapter": "Prüfung"
   }
