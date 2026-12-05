@@ -251,5 +251,185 @@ window.MODULE_DATA.flashcards=[
     "difficulty": "mittel",
     "front": "In welcher Reihenfolge empfiehlt die Dozentin das Selbststudium?",
     "back": "Skript lesen → Folien durcharbeiten → Übungsblatt selbst lösen → Musterlösung kontrollieren → Moodle-Test als Lernkontrolle. [Lernhinweise S. 1–2]"
+  },
+  {
+    "id": "wri-dec26-l10-c1",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Grundlagen",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche vier Fallgruppen einer Leistungsstörung nennt die Vorlesung?",
+    "back": "Nichtleistung, Schuldnerverzug, Verletzung einer Neben-/Schutzpflicht und Gewährleistung. [Foliensatz 10, F. 5]"
+  },
+  {
+    "id": "wri-dec26-l10-c2",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Schadensersatz",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Voraussetzungen prüfst du bei § 280 Abs. 1 BGB?",
+    "back": "Schuldverhältnis, Pflichtverletzung, Vertretenmüssen und Schaden; das Vertretenmüssen wird grundsätzlich vermutet. [Foliensatz 10, F. 4–9]"
+  },
+  {
+    "id": "wri-dec26-l10-c3",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Vertretenmüssen",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Bedeutung haben §§ 276 und 278 BGB?",
+    "back": "§ 276: Vorsatz und Fahrlässigkeit; § 278: grundsätzlich Zurechnung des Verschuldens von Erfüllungsgehilfen. [Foliensatz 10, F. 6–7]"
+  },
+  {
+    "id": "wri-dec26-l10-c4",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Schuldnerverzug",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was ist für einen Schuldnerverzug gemäß § 286 BGB grundsätzlich erforderlich?",
+    "back": "Fälliger/durchsetzbarer Anspruch, Nichtleistung, Mahnung oder deren Entbehrlichkeit, Vertretenmüssen. [Foliensatz 10, F. 16–21]"
+  },
+  {
+    "id": "wri-dec26-l10-c5",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Schadensersatz",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wodurch unterscheidet sich Schadensersatz neben der Leistung von statt der Leistung?",
+    "back": "Neben der Leistung: Schaden zusätzlich zur weiterhin beanspruchten Leistung, z. B. Verzögerungsschaden; statt der Leistung: ersetzt das Leistungsinteresse z. B. nach erfolgloser angemessener Fristsetzung. [Foliensatz 10, F. 8–14]"
+  },
+  {
+    "id": "wri-dec26-l10-c6",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Fristen",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wann ist die Mahnung bei Verzug entbehrlich?",
+    "back": "Beispielsweise wenn ein kalendermäßig bestimmter Leistungstermin vereinbart ist (§ 286 Abs. 2 Nr. 1 BGB). [Foliensatz 10, F. 21]"
+  },
+  {
+    "id": "wri-dec26-l10-c7",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Fristen",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wann kann beim Schadensersatz statt der Leistung eine Nachfrist entfallen?",
+    "back": "Bei ernsthafter und endgültiger Leistungsverweigerung oder besonderen Umständen nach § 281 Abs. 2 BGB. [Foliensatz 10, F. 14]"
+  },
+  {
+    "id": "wri-dec26-l10-c8",
+    "lecture": "Leistungsstörungen",
+    "chapter": "Fall",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was ist beim Radlader-Deckungskauf über 65.000 € statt 60.000 € zu prüfen?",
+    "back": "Schuldverhältnis, Nichtleistung, wirksame erfolglose Fristsetzung, Zurechnung des Mitarbeiterverschuldens und ersatzfähige Mehrkosten (5.000 €). [Übungsblatt 10 mit Lösung, S. 4]"
+  },
+  {
+    "id": "wri-dec26-k11-c1",
+    "lecture": "Kaufrecht I",
+    "chapter": "Kaufvertrag",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Hauptpflichten haben Verkäufer und Käufer gemäß § 433 BGB?",
+    "back": "Verkäufer: Übergabe, Eigentumsverschaffung, mangelfreie Leistung; Käufer: Kaufpreiszahlung und Abnahme. [Foliensatz 11, F. 5–6]"
+  },
+  {
+    "id": "wri-dec26-k11-c2",
+    "lecture": "Kaufrecht I",
+    "chapter": "Sachmangel",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche drei Anforderungsgruppen nennt § 434 BGB?",
+    "back": "Subjektive, objektive und Montageanforderungen. [Foliensatz 11, F. 17–19]"
+  },
+  {
+    "id": "wri-dec26-k11-c3",
+    "lecture": "Kaufrecht I",
+    "chapter": "Zeitpunkt",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Wann muss ein Sachmangel grundsätzlich vorliegen?",
+    "back": "Zum Zeitpunkt des Gefahrübergangs, etwa bei Übergabe gemäß § 446 BGB; Spezialregeln beachten. [Foliensatz 11, F. 20]"
+  },
+  {
+    "id": "wri-dec26-k11-c4",
+    "lecture": "Kaufrecht I",
+    "chapter": "Rechte",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche Rechte des Käufers stehen in § 437 BGB?",
+    "back": "Nacherfüllung; Rücktritt oder Minderung; Schadensersatz bzw. Ersatz vergeblicher Aufwendungen. [Foliensatz 11, F. 26]"
+  },
+  {
+    "id": "wri-dec26-k11-c5",
+    "lecture": "Kaufrecht I",
+    "chapter": "Nacherfüllung",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche zwei Formen der Nacherfüllung gibt es?",
+    "back": "Nachbesserung (Reparatur) und Nachlieferung (Ersatzlieferung). [Foliensatz 11, F. 28]"
+  },
+  {
+    "id": "wri-dec26-k11-c6",
+    "lecture": "Kaufrecht I",
+    "chapter": "Garantie",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Was unterscheidet Garantie von Gewährleistung?",
+    "back": "Gesetzliche Mängelrechte gegenüber einer zusätzlich übernommenen freiwilligen Garantie nach ihrem Inhalt, z. B. § 443 BGB. [Foliensatz 11, F. 33–34]"
+  },
+  {
+    "id": "wri-dec26-k11-c7",
+    "lecture": "Kaufrecht I",
+    "chapter": "Reform",
+    "tags": [
+      "Neue Kursunterlagen",
+      "WS 2026/27"
+    ],
+    "difficulty": "mittel",
+    "front": "Welche drei Produktgruppen unterscheidet die Kaufrechts-Vorlesung?",
+    "back": "Analoge Waren, Waren mit digitalen Elementen und digitale Produkte. [Foliensatz 11, F. 9–10]"
   }
 ];
